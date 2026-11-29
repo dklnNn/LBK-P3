@@ -1,0 +1,13 @@
+t_s,rule,name,phase,trial,marker
+49.273,R1,eda_gate,start,1,adaptation:eda_gate|rule=R1|phase=start|trial=1|eda_us=6.14|base_us=3.78
+62.247,R1,eda_gate,end,1,adaptation:eda_gate|rule=R1|phase=end|trial=1|dur_s=12.98|end=preempted_by_R2|eda_us=6.94
+62.261,R2,tracking_pause,start,1,adaptation:tracking_pause|rule=R2|phase=start|trial=1
+70.238,R2,tracking_pause,end,1,adaptation:tracking_pause|rule=R2|phase=end|trial=1|dur_s=7.99|end=gaze_restored|eda_us=6.68
+70.28,R1,eda_gate,start,1,adaptation:eda_gate|rule=R1|phase=start|trial=1|eda_us=6.68|base_us=3.78
+79.116,R1,eda_gate,end,1,adaptation:eda_gate|rule=R1|phase=end|trial=1|dur_s=8.88|end=eda_returned|eda_us=4.13
+113.376,R4,fatigue_break,start,2,adaptation:fatigue_break|rule=R4|phase=start|trial=2
+123.158,R4,fatigue_break,end,2,adaptation:fatigue_break|rule=R4|phase=end|trial=2|dur_s=9.79|end=participant_key|eda_us=2.36
+199.2,R1,eda_gate,start,6,adaptation:eda_gate|rule=R1|phase=start|trial=6|eda_us=4.33|base_us=3.78
+200.864,R1,eda_gate,end,6,adaptation:eda_gate|rule=R1|phase=end|trial=6|dur_s=1.67|end=eda_returned|eda_us=4.14
+230.027,R1,eda_gate,start,7,adaptation:eda_gate|rule=R1|phase=start|trial=7|eda_us=6.53|base_us=3.78
+250.029,R1,eda_gate,end,7,adaptation:eda_gate|rule=R1|phase=end|trial=7|dur_s=20.01|end=timeout|eda_us=6.76

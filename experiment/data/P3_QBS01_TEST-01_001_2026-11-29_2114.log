@@ -1,0 +1,2481 @@
+11.6151 	WARNING 	Font Manager failed to load file /System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc
+11.6451 	WARNING 	Font Manager failed to load file /System/Library/PrivateFrameworks/FontServices.framework/Resources/Reserved/PingFangUI.ttc
+207.8026 	INFO 	Loaded monitor calibration from ['2026_10_12 19:48']
+207.8147 	WARNING 	User requested fullscreen with size [1920 1080], but screen is actually [1470, 956]. Using actual size
+207.9842 	INFO 	Using renderer 'Apple M5' for graphics
+207.9842 	INFO 	OpenGL version supported by driver is 2..
+208.0060 	EXP 	Created window1 = Window(allowGUI=False, allowStencil=False, autoLog=True, backendConf=UNKNOWN, backgroundFit=<method-wrapper '__getattribute__' of attributeSetter object at 0x17a31fbb0>, backgroundImage=<method-wrapper '__getattribute__' of attributeSetter object at 0x17a31fb50>, bitsMode=UNKNOWN, blendMode='avg', bpc=(8, 8, 8), color=array([0, 0, 0]), colorSpace='rgb', depthBits=8, fullscr=True, gamma=None, gammaErrorPolicy='raise', infoMsg=UNKNOWN, lms=UNKNOWN, monitor=<psychopy.monitors.calibTools.Monitor object at 0x17a830760>, multiSample=False, name='window1', numSamples=2, pos=[np.float64(0.0), np.float64(0.0)], screen=0, size=array([2940, 1912]), stencilBits=0, stereo=False, title='PsychoPy', units='height', useFBO=True, useRetina=True, viewOri=0.0, viewPos=None, viewScale=None, waitBlanking=True, winType='pyglet')
+208.0060 	EXP 	window1: backgroundImage = ''
+208.0060 	EXP 	window1: backgroundFit = 'none'
+208.2204 	EXP 	window1: Attempting to measure frame rate of screen (0) ...
+208.2204 	EXP 	window1: recordFrameIntervals = False
+208.3476 	EXP 	window1: recordFrameIntervals = True
+208.8056 	EXP 	Screen (0) actual frame rate measured at 119.50Hz
+208.8057 	EXP 	window1: recordFrameIntervals = False
+220.8061 	INFO 	keyboard.Keyboard is using iohub backend.
+220.8061 	EXP 	P3_QBS01: status = STARTED
+224.4527 	INFO 	keyboard.Keyboard is using iohub backend.
+224.5259 	EXP 	Created instr_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='instr_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.4)
+224.5604 	EXP 	Created stim = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='stim', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1.7778, 1.    ]), texRes=128.0, units='height', win=Window(...))
+224.5609 	EXP 	Created blank = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='blank', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.4)
+224.5996 	EXP 	Created sam_val_q = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='sam_val_q', opacity=1, ori=0.0, pos=array([0.  , 0.36]), rgb=UNKNOWN, text='Jak przyjemne było to doświadczenie?', units='height', win=Window(...), wrapWidth=1.4)
+224.6343 	EXP 	Created sam_val = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-2, fillColor=None, flip=False, font='Arial', granularity=1.0, labelColor=None, labelHeight=np.float64(0.025), labelWrapWidth=None, labels=['nieprzyjemne', 'przyjemne'], lineColor=None, markerColor=None, name='sam_val', opacity=None, ori=0.0, pos=array([0.  , 0.28]), readOnly=False, self=UNKNOWN, size=array([1.2 , 0.04]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5, 6, 7, 8, 9]), units='height', win=Window(...))
+224.6363 	EXP 	Created sam_aro_q = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='sam_aro_q', opacity=1, ori=0.0, pos=array([0. , 0.1]), rgb=UNKNOWN, text='Jak bardzo czujesz się pobudzona / pobudzony?', units='height', win=Window(...), wrapWidth=1.4)
+224.6576 	EXP 	Created sam_aro = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-4, fillColor=None, flip=False, font='Arial', granularity=1.0, labelColor=None, labelHeight=np.float64(0.025), labelWrapWidth=None, labels=['spokój', 'pobudzenie'], lineColor=None, markerColor=None, name='sam_aro', opacity=None, ori=0.0, pos=array([0.  , 0.02]), readOnly=False, self=UNKNOWN, size=array([1.2 , 0.04]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5, 6, 7, 8, 9]), units='height', win=Window(...))
+224.6601 	EXP 	Created sam_dom_q = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='sam_dom_q', opacity=1, ori=0.0, pos=array([ 0.  , -0.16]), rgb=UNKNOWN, text='Na ile czujesz kontrolę nad sytuacją?', units='height', win=Window(...), wrapWidth=1.4)
+224.6795 	EXP 	Created sam_dom = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-6, fillColor=None, flip=False, font='Arial', granularity=1.0, labelColor=None, labelHeight=np.float64(0.025), labelWrapWidth=None, labels=['brak kontroli', 'pełna kontrola'], lineColor=None, markerColor=None, name='sam_dom', opacity=None, ori=0.0, pos=array([ 0.  , -0.24]), readOnly=False, self=UNKNOWN, size=array([1.2 , 0.04]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5, 6, 7, 8, 9]), units='height', win=Window(...))
+224.6846 	EXP 	Created sam_hint = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.03), italic=False, languageStyle='LTR', name='sam_hint', opacity=1, ori=0.0, pos=array([ 0.  , -0.42]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.4)
+224.6901 	EXP 	Created kt_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='kt_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.4)
+224.6904 	EXP 	Created gate_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=0.04, italic=False, languageStyle='LTR', name='gate_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.4)
+224.6928 	EXP 	Created stim = ImageStim(__class__=<class 'psychopy.visual.image.ImageStim'>, anchor=('center', 'center'), autoLog=True, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=np.False_, flipVert=np.False_, image='default.png', interpolate=True, mask=None, maskParams=None, name='stim', opacity=1, ori=0.0, pos=array([0., 0.]), size=array([1.7778, 1.    ]), texRes=128.0, units='height', win=Window(...))
+224.6933 	EXP 	Created blank = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='blank', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='', units='height', win=Window(...), wrapWidth=1.4)
+224.6960 	EXP 	Created sam_val_q = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='sam_val_q', opacity=1, ori=0.0, pos=array([0.  , 0.36]), rgb=UNKNOWN, text='Jak przyjemne było to doświadczenie?', units='height', win=Window(...), wrapWidth=1.4)
+224.7110 	EXP 	Created sam_val = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-2, fillColor=None, flip=False, font='Arial', granularity=1.0, labelColor=None, labelHeight=np.float64(0.025), labelWrapWidth=None, labels=['nieprzyjemne', 'przyjemne'], lineColor=None, markerColor=None, name='sam_val', opacity=None, ori=0.0, pos=array([0.  , 0.28]), readOnly=False, self=UNKNOWN, size=array([1.2 , 0.04]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5, 6, 7, 8, 9]), units='height', win=Window(...))
+224.7127 	EXP 	Created sam_aro_q = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-3.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='sam_aro_q', opacity=1, ori=0.0, pos=array([0. , 0.1]), rgb=UNKNOWN, text='Jak bardzo czujesz się pobudzona / pobudzony?', units='height', win=Window(...), wrapWidth=1.4)
+224.7272 	EXP 	Created sam_aro = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-4, fillColor=None, flip=False, font='Arial', granularity=1.0, labelColor=None, labelHeight=np.float64(0.025), labelWrapWidth=None, labels=['spokój', 'pobudzenie'], lineColor=None, markerColor=None, name='sam_aro', opacity=None, ori=0.0, pos=array([0.  , 0.02]), readOnly=False, self=UNKNOWN, size=array([1.2 , 0.04]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5, 6, 7, 8, 9]), units='height', win=Window(...))
+224.7290 	EXP 	Created sam_dom_q = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-5.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.035), italic=False, languageStyle='LTR', name='sam_dom_q', opacity=1, ori=0.0, pos=array([ 0.  , -0.16]), rgb=UNKNOWN, text='Na ile czujesz kontrolę nad sytuacją?', units='height', win=Window(...), wrapWidth=1.4)
+224.7438 	EXP 	Created sam_dom = Slider(__class__=<class 'psychopy.visual.slider.Slider'>, autoDraw=False, autoLog=True, borderColor=None, color=None, colorSpace='rgb', depth=-6, fillColor=None, flip=False, font='Arial', granularity=1.0, labelColor=None, labelHeight=np.float64(0.025), labelWrapWidth=None, labels=['brak kontroli', 'pełna kontrola'], lineColor=None, markerColor=None, name='sam_dom', opacity=None, ori=0.0, pos=array([ 0.  , -0.24]), readOnly=False, self=UNKNOWN, size=array([1.2 , 0.04]), startValue=None, style='rating', styleTweaks=[], ticks=array([1, 2, 3, 4, 5, 6, 7, 8, 9]), units='height', win=Window(...))
+224.7455 	EXP 	Created sam_hint = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-7.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.03), italic=False, languageStyle='LTR', name='sam_hint', opacity=1, ori=0.0, pos=array([ 0.  , -0.42]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.4)
+224.7478 	EXP 	Created pauza_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-1.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='pauza_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text=str(...), units='height', win=Window(...), wrapWidth=1.4)
+224.7521 	EXP 	Created end_text = TextStim(__class__=<class 'psychopy.visual.text.TextStim'>, alignHoriz=method-wrapper(...), alignText='center', alignVert=method-wrapper(...), anchorHoriz='center', anchorVert='center', antialias=True, autoDraw=False, autoLog=True, bold=False, color=array([1., 1., 1.]), colorSpace='rgb', contrast=1.0, depth=-2.0, draggable=False, flipHoriz=False, flipVert=False, font='Arial', fontFiles=[], height=np.float64(0.04), italic=False, languageStyle='LTR', name='end_text', opacity=1, ori=0.0, pos=array([0., 0.]), rgb=UNKNOWN, text='Dziękujemy! To koniec tej części badania.', units='height', win=Window(...), wrapWidth=1.4)
+0.0079 	EXP 	sam_val: autoLog = True
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: contrast = 1.0
+0.0079 	EXP 	sam_val: markerPos = None
+0.0079 	EXP 	sam_val: autoLog = True
+0.0079 	EXP 	sam_aro: autoLog = True
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: contrast = 1.0
+0.0079 	EXP 	sam_aro: markerPos = None
+0.0079 	EXP 	sam_aro: autoLog = True
+0.0079 	EXP 	sam_dom: autoLog = True
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: contrast = 1.0
+0.0079 	EXP 	sam_dom: markerPos = None
+0.0079 	EXP 	sam_dom: autoLog = True
+0.0079 	EXP 	sam_val: autoLog = True
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: styleTweaks = []
+0.0079 	EXP 	sam_val: contrast = 1.0
+0.0079 	EXP 	sam_val: markerPos = None
+0.0079 	EXP 	sam_val: autoLog = True
+0.0079 	EXP 	sam_aro: autoLog = True
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: styleTweaks = []
+0.0079 	EXP 	sam_aro: contrast = 1.0
+0.0079 	EXP 	sam_aro: markerPos = None
+0.0079 	EXP 	sam_aro: autoLog = True
+0.0079 	EXP 	sam_dom: autoLog = True
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: styleTweaks = []
+0.0079 	EXP 	sam_dom: contrast = 1.0
+0.0079 	EXP 	sam_dom: markerPos = None
+0.0079 	EXP 	sam_dom: autoLog = True
+0.0113 	EXP 	eyetracker.setRecordingState(True)
+0.0177 	INFO 	Keyboard events cleared
+0.0167 	EXP 	instr_text: autoDraw = True
+11.9682 	EXP 	Device response: <KeyPress from None: t=11.945706875000042, value=space, duration=None>
+11.9896 	EXP 	Imported conditions/trening.csv as conditions, 2 conditions, 8 params
+11.9901 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'proba': np.int64(1), 'stim_id': 'T1', 'wariant': 'trening', 'image': 'stimuli/P3_trening_1.png', 'kategoria': 'trening', 'tonacja': 'neutralna', 'cykl': np.int64(0), 'pauza_po': np.int64(0), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+12.0371 	EXP 	Device response: <KeyPress from None: t=11.945706875000042, value=space, duration=0.08367529099996318>
+12.0535 	DATA 	Keypress: space
+12.0618 	EXP 	instr_text: autoDraw = False
+12.0618 	EXP 	stim: image = 'stimuli/P3_trening_1.png'
+12.0618 	EXP 	stim: autoDraw = True
+16.0572 	EXP 	stim: autoDraw = False
+16.0572 	EXP 	blank: autoDraw = True
+17.0418 	INFO 	Keyboard events cleared
+17.1398 	EXP 	blank: autoDraw = False
+17.1398 	EXP 	sam_val: markerPos = None
+17.1398 	EXP 	sam_val: markerPos = None
+17.1398 	EXP 	sam_aro: markerPos = None
+17.1398 	EXP 	sam_aro: markerPos = None
+17.1398 	EXP 	sam_dom: markerPos = None
+17.1398 	EXP 	sam_dom: markerPos = None
+17.1398 	EXP 	sam_val_q: autoDraw = True
+17.1398 	EXP 	sam_val: autoDraw = True
+17.1398 	EXP 	sam_aro_q: autoDraw = True
+17.1398 	EXP 	sam_aro: autoDraw = True
+17.1398 	EXP 	sam_dom_q: autoDraw = True
+17.1398 	EXP 	sam_dom: autoDraw = True
+17.1398 	EXP 	sam_hint: autoDraw = True
+23.7561 	DATA 	Keypress: right
+23.7657 	EXP 	Device response: <KeyPress from None: t=23.73239724999985, value=right, duration=None>
+23.8491 	EXP 	Device response: <KeyPress from None: t=23.73239724999985, value=right, duration=0.11337629100012236>
+25.0318 	DATA 	Mouse: Left button down, pos=(0,785)
+25.4368 	DATA 	Mouse:  Left button up, pos=(167,951)
+31.2983 	DATA 	Mouse: Left button down, pos=(162,854)
+31.5880 	DATA 	Mouse:  Left button up, pos=(158,849)
+32.2318 	EXP 	Device response: <KeyPress from None: t=32.226462416000004, value=lcmd, duration=None>
+32.2333 	DATA 	Keypress: lcommand
+32.5887 	EXP 	Device response: <KeyPress from None: t=32.58729395799992, value=lshift, duration=None>
+32.5915 	DATA 	Keypress: lshift
+32.8332 	EXP 	Device response: <KeyPress from None: t=32.82276379099994, value=3, duration=None>
+32.9139 	EXP 	Device response: <KeyPress from None: t=32.82276379099994, value=3, duration=0.08777058400005444>
+33.0587 	EXP 	Device response: <KeyPress from None: t=32.226462416000004, value=lcmd, duration=0.8239810840000246>
+33.0806 	EXP 	Device response: <KeyPress from None: t=32.58729395799992, value=lshift, duration=0.47900445799996305>
+34.3021 	DATA 	Mouse: Left button down, pos=(349,953)
+34.6827 	DATA 	Mouse:  Left button up, pos=(171,954)
+34.9827 	DATA 	Mouse: Left button down, pos=(165,951)
+35.6041 	DATA 	Mouse:  Left button up, pos=(271,956)
+37.3321 	DATA 	Mouse: Left button down, pos=(586,743)
+37.3490 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.3620 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.3740 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.3862 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.3984 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.4126 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.4236 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.4347 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.4464 	EXP 	sam_val: markerPos = np.float64(3.9609483960948397)
+37.4495 	DATA 	Mouse:  Left button up, pos=(586,743)
+37.4582 	EXP 	sam_val: markerPos = 4.0
+39.3051 	DATA 	Mouse: Left button down, pos=(444,498)
+39.3151 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.3292 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.3408 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.3525 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.3648 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.3791 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.3903 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.4019 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.4290 	EXP 	sam_aro: markerPos = np.float64(2.9707112970711296)
+39.4323 	DATA 	Mouse:  Left button up, pos=(444,498)
+39.4411 	EXP 	sam_aro: markerPos = 3.0
+43.7039 	DATA 	Mouse: Left button down, pos=(314,744)
+43.7132 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.7245 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.7352 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.7625 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.7746 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.7863 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.7982 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.8123 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.8241 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.8357 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.8626 	EXP 	sam_val: markerPos = np.float64(2.0641562064156207)
+43.8660 	DATA 	Mouse:  Left button up, pos=(314,744)
+43.8746 	EXP 	sam_val: markerPos = 2.0
+44.6372 	DATA 	Mouse: Left button down, pos=(607,501)
+44.6469 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.6586 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.6695 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.6816 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.6956 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7069 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7181 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7299 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7413 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7533 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7652 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7790 	EXP 	sam_aro: markerPos = np.float64(4.107391910739191)
+44.7827 	DATA 	Mouse:  Left button up, pos=(607,501)
+44.7911 	EXP 	sam_aro: markerPos = 4.0
+47.0819 	DATA 	Mouse: Left button down, pos=(460,251)
+47.0984 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1121 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1242 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1363 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1485 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1620 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1740 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1858 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.1978 	EXP 	sam_dom: markerPos = np.float64(3.082287308228731)
+47.2010 	DATA 	Mouse:  Left button up, pos=(460,251)
+47.2125 	EXP 	sam_dom: markerPos = 3.0
+48.1317 	EXP 	Device response: <KeyPress from None: t=48.10737012499999, value=space, duration=None>
+48.1341 	DATA 	Keypress: space
+48.2052 	EXP 	Device response: <KeyPress from None: t=48.10737012499999, value=space, duration=0.096516500000007>
+48.2185 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'proba': np.int64(2), 'stim_id': 'T2', 'wariant': 'trening', 'image': 'stimuli/P3_trening_2.png', 'kategoria': 'trening', 'tonacja': 'neutralna', 'cykl': np.int64(0), 'pauza_po': np.int64(0), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+48.2683 	EXP 	sam_val_q: autoDraw = False
+48.2683 	EXP 	sam_val: autoDraw = False
+48.2683 	EXP 	sam_aro_q: autoDraw = False
+48.2683 	EXP 	sam_aro: autoDraw = False
+48.2683 	EXP 	sam_dom_q: autoDraw = False
+48.2683 	EXP 	sam_dom: autoDraw = False
+48.2683 	EXP 	sam_hint: autoDraw = False
+48.2683 	EXP 	stim: image = 'stimuli/P3_trening_2.png'
+48.2683 	EXP 	stim: autoDraw = True
+52.2670 	EXP 	stim: autoDraw = False
+52.2670 	EXP 	stim: autoDraw = False
+52.2670 	EXP 	blank: autoDraw = True
+53.2601 	INFO 	Keyboard events cleared
+53.2893 	EXP 	blank: autoDraw = False
+53.2893 	EXP 	blank: autoDraw = False
+53.2893 	EXP 	sam_val: markerPos = None
+53.2893 	EXP 	sam_val: markerPos = None
+53.2893 	EXP 	sam_aro: markerPos = None
+53.2893 	EXP 	sam_aro: markerPos = None
+53.2893 	EXP 	sam_dom: markerPos = None
+53.2893 	EXP 	sam_dom: markerPos = None
+53.2893 	EXP 	sam_val_q: autoDraw = True
+53.2893 	EXP 	sam_val: autoDraw = True
+53.2893 	EXP 	sam_aro_q: autoDraw = True
+53.2893 	EXP 	sam_aro: autoDraw = True
+53.2893 	EXP 	sam_dom_q: autoDraw = True
+53.2893 	EXP 	sam_dom: autoDraw = True
+53.2893 	EXP 	sam_hint: autoDraw = True
+56.3364 	DATA 	Mouse: Left button down, pos=(293,742)
+56.3458 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.3573 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.3686 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.3957 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4081 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4198 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4318 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4453 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4574 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4651 	DATA 	Mouse:  Left button up, pos=(293,742)
+56.4695 	EXP 	sam_val: markerPos = np.float64(1.9177126917712695)
+56.4816 	EXP 	sam_val: markerPos = 2.0
+60.8535 	DATA 	Mouse: Left button down, pos=(733,487)
+60.8632 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.8751 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.8869 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.8984 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.9120 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.9237 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.9314 	DATA 	Mouse:  Left button up, pos=(733,487)
+60.9360 	EXP 	sam_aro: markerPos = np.float64(4.9860529986053)
+60.9486 	EXP 	sam_aro: markerPos = 5.0
+63.8993 	DATA 	Mouse: Left button down, pos=(579,259)
+63.9087 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+63.9211 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+63.9326 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+63.9454 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+63.9571 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+63.9687 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+63.9958 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+64.0081 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+64.0164 	DATA 	Mouse:  Left button up, pos=(579,259)
+64.0212 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+64.0324 	EXP 	sam_dom: markerPos = 4.0
+64.3597 	EXP 	Device response: <KeyPress from None: t=64.35367687500002, value=space, duration=None>
+64.3621 	DATA 	Keypress: space
+64.4541 	EXP 	Device response: <KeyPress from None: t=64.35367687500002, value=space, duration=0.09675066599993443>
+64.4638 	INFO 	Keyboard events cleared
+64.4629 	EXP 	sam_val_q: autoDraw = False
+64.4629 	EXP 	sam_val: autoDraw = False
+64.4629 	EXP 	sam_aro_q: autoDraw = False
+64.4629 	EXP 	sam_aro: autoDraw = False
+64.4629 	EXP 	sam_dom_q: autoDraw = False
+64.4629 	EXP 	sam_dom: autoDraw = False
+64.4629 	EXP 	sam_hint: autoDraw = False
+64.4629 	EXP 	kt_text: autoDraw = True
+70.5826 	EXP 	Device response: <KeyPress from None: t=70.57980504099987, value=space, duration=None>
+70.5923 	EXP 	Imported conditions/lista_L1.csv as conditions, 30 conditions, 8 params
+70.5929 	EXP 	New trial (rep=0, index=0): <Trial 0 (0 in rep 0) data={'proba': np.int64(1), 'stim_id': 'A', 'wariant': 'barwny', 'image': 'stimuli/P3_A_pejzaz_ciepla.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(1), 'pauza_po': np.int64(0), 'thisN': 0, 'thisTrialN': 0, 'thisRepN': 0}>
+70.5943 	INFO 	Keyboard events cleared
+70.6846 	EXP 	Device response: <KeyPress from None: t=70.57980504099987, value=space, duration=0.09075545900009274>
+70.6857 	DATA 	Keypress: space
+70.6915 	EXP 	kt_text: autoDraw = False
+70.6915 	EXP 	gate_text: autoDraw = False
+70.6915 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla.png'
+70.6915 	EXP 	stim: autoDraw = True
+74.6961 	EXP 	stim: autoDraw = False
+74.6961 	EXP 	blank: autoDraw = True
+75.6854 	INFO 	Keyboard events cleared
+75.7134 	EXP 	blank: autoDraw = False
+75.7134 	EXP 	blank: autoDraw = False
+75.7134 	EXP 	sam_val: markerPos = None
+75.7134 	EXP 	sam_val: markerPos = None
+75.7134 	EXP 	sam_aro: markerPos = None
+75.7134 	EXP 	sam_aro: markerPos = None
+75.7134 	EXP 	sam_dom: markerPos = None
+75.7134 	EXP 	sam_dom: markerPos = None
+75.7134 	EXP 	sam_val_q: autoDraw = True
+75.7134 	EXP 	sam_val: autoDraw = True
+75.7134 	EXP 	sam_aro_q: autoDraw = True
+75.7134 	EXP 	sam_aro: autoDraw = True
+75.7134 	EXP 	sam_dom_q: autoDraw = True
+75.7134 	EXP 	sam_dom: autoDraw = True
+75.7134 	EXP 	sam_hint: autoDraw = True
+78.2500 	DATA 	Mouse: Left button down, pos=(1022,746)
+78.2591 	EXP 	sam_val: markerPos = np.float64(7.001394700139469)
+78.2710 	EXP 	sam_val: markerPos = np.float64(7.001394700139469)
+78.2827 	EXP 	sam_val: markerPos = np.float64(7.001394700139469)
+78.2951 	EXP 	sam_val: markerPos = np.float64(7.001394700139469)
+78.2986 	DATA 	Mouse:  Left button up, pos=(1022,746)
+78.3071 	EXP 	sam_val: markerPos = 7.0
+80.7822 	DATA 	Mouse: Left button down, pos=(297,489)
+80.7912 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8030 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8151 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8290 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8409 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8525 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8649 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8789 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.8905 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.9021 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.9291 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+80.9326 	DATA 	Mouse:  Left button up, pos=(297,489)
+80.9415 	EXP 	sam_aro: markerPos = 2.0
+88.6705 	DATA 	Mouse: Left button down, pos=(1023,250)
+88.6958 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7081 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7205 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7327 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7454 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7578 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7699 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7816 	EXP 	sam_dom: markerPos = np.float64(7.00836820083682)
+88.7852 	DATA 	Mouse:  Left button up, pos=(1023,250)
+88.7949 	EXP 	sam_dom: markerPos = 7.0
+89.4154 	EXP 	Device response: <KeyPress from None: t=89.39553649999993, value=space, duration=None>
+89.4175 	DATA 	Keypress: space
+89.4985 	EXP 	Device response: <KeyPress from None: t=89.39553649999993, value=space, duration=0.10074745800011442>
+89.5002 	EXP 	New trial (rep=0, index=1): <Trial 1 (1 in rep 0) data={'proba': np.int64(2), 'stim_id': 'B', 'wariant': 'barwny', 'image': 'stimuli/P3_B_pejzaz_zimna.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(1), 'pauza_po': np.int64(0), 'thisN': 1, 'thisTrialN': 1, 'thisRepN': 0}>
+89.5011 	INFO 	Keyboard events cleared
+89.5776 	EXP 	sam_val_q: autoDraw = False
+89.5776 	EXP 	sam_val: autoDraw = False
+89.5776 	EXP 	sam_aro_q: autoDraw = False
+89.5776 	EXP 	sam_aro: autoDraw = False
+89.5776 	EXP 	sam_dom_q: autoDraw = False
+89.5776 	EXP 	sam_dom: autoDraw = False
+89.5776 	EXP 	sam_hint: autoDraw = False
+89.5776 	EXP 	pauza_text: autoDraw = False
+89.5776 	EXP 	gate_text: autoDraw = False
+89.5776 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna.png'
+89.5776 	EXP 	stim: autoDraw = True
+93.5754 	EXP 	stim: autoDraw = False
+93.5754 	EXP 	stim: autoDraw = False
+93.5754 	EXP 	blank: autoDraw = True
+94.5693 	INFO 	Keyboard events cleared
+94.5950 	EXP 	blank: autoDraw = False
+94.5950 	EXP 	blank: autoDraw = False
+94.5950 	EXP 	sam_val: markerPos = None
+94.5950 	EXP 	sam_val: markerPos = None
+94.5950 	EXP 	sam_aro: markerPos = None
+94.5950 	EXP 	sam_aro: markerPos = None
+94.5950 	EXP 	sam_dom: markerPos = None
+94.5950 	EXP 	sam_dom: markerPos = None
+94.5950 	EXP 	sam_val_q: autoDraw = True
+94.5950 	EXP 	sam_val: autoDraw = True
+94.5950 	EXP 	sam_aro_q: autoDraw = True
+94.5950 	EXP 	sam_aro: autoDraw = True
+94.5950 	EXP 	sam_dom_q: autoDraw = True
+94.5950 	EXP 	sam_dom: autoDraw = True
+94.5950 	EXP 	sam_hint: autoDraw = True
+98.2661 	DATA 	Mouse: Left button down, pos=(877,752)
+98.2751 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.2866 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.2984 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.3121 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.3236 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.3351 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.3622 	EXP 	sam_val: markerPos = np.float64(5.99023709902371)
+98.3654 	DATA 	Mouse:  Left button up, pos=(877,752)
+98.3742 	EXP 	sam_val: markerPos = 6.0
+99.5872 	DATA 	Mouse: Left button down, pos=(743,496)
+99.5972 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6091 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6207 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6325 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6451 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6568 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6686 	EXP 	sam_aro: markerPos = np.float64(5.0557880055788)
+99.6715 	DATA 	Mouse:  Left button up, pos=(743,496)
+99.6956 	EXP 	sam_aro: markerPos = 5.0
+102.7385 	DATA 	Mouse: Left button down, pos=(599,239)
+102.7483 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.7620 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.7741 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.7863 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.7984 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.8120 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.8234 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.8353 	EXP 	sam_dom: markerPos = np.float64(4.051603905160391)
+102.8385 	DATA 	Mouse:  Left button up, pos=(599,239)
+102.8476 	EXP 	sam_dom: markerPos = 4.0
+103.6225 	EXP 	Device response: <KeyPress from None: t=103.61931533300003, value=space, duration=None>
+103.6246 	DATA 	Keypress: space
+103.7053 	EXP 	Device response: <KeyPress from None: t=103.61931533300003, value=space, duration=0.08478841699979967>
+103.7182 	EXP 	New trial (rep=0, index=2): <Trial 2 (2 in rep 0) data={'proba': np.int64(3), 'stim_id': 'C', 'wariant': 'barwny', 'image': 'stimuli/P3_C_twarz_ciepla.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(1), 'pauza_po': np.int64(0), 'thisN': 2, 'thisTrialN': 2, 'thisRepN': 0}>
+103.7191 	INFO 	Keyboard events cleared
+103.7829 	EXP 	sam_val_q: autoDraw = False
+103.7829 	EXP 	sam_val: autoDraw = False
+103.7829 	EXP 	sam_aro_q: autoDraw = False
+103.7829 	EXP 	sam_aro: autoDraw = False
+103.7829 	EXP 	sam_dom_q: autoDraw = False
+103.7829 	EXP 	sam_dom: autoDraw = False
+103.7829 	EXP 	sam_hint: autoDraw = False
+103.7829 	EXP 	pauza_text: autoDraw = False
+103.7829 	EXP 	gate_text: autoDraw = False
+103.7829 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla.png'
+103.7829 	EXP 	stim: autoDraw = True
+107.7882 	EXP 	stim: autoDraw = False
+107.7882 	EXP 	stim: autoDraw = False
+107.7882 	EXP 	blank: autoDraw = True
+108.7748 	INFO 	Keyboard events cleared
+108.8011 	EXP 	blank: autoDraw = False
+108.8011 	EXP 	blank: autoDraw = False
+108.8011 	EXP 	sam_val: markerPos = None
+108.8011 	EXP 	sam_val: markerPos = None
+108.8011 	EXP 	sam_aro: markerPos = None
+108.8011 	EXP 	sam_aro: markerPos = None
+108.8011 	EXP 	sam_dom: markerPos = None
+108.8011 	EXP 	sam_dom: markerPos = None
+108.8011 	EXP 	sam_val_q: autoDraw = True
+108.8011 	EXP 	sam_val: autoDraw = True
+108.8011 	EXP 	sam_aro_q: autoDraw = True
+108.8011 	EXP 	sam_aro: autoDraw = True
+108.8011 	EXP 	sam_dom_q: autoDraw = True
+108.8011 	EXP 	sam_dom: autoDraw = True
+108.8011 	EXP 	sam_hint: autoDraw = True
+112.7679 	DATA 	Mouse: Left button down, pos=(886,752)
+112.7787 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.7905 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8019 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8290 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8410 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8528 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8651 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8787 	EXP 	sam_val: markerPos = np.float64(6.052998605299861)
+112.8822 	DATA 	Mouse:  Left button up, pos=(886,752)
+112.8908 	EXP 	sam_val: markerPos = 6.0
+114.0037 	DATA 	Mouse: Left button down, pos=(297,497)
+114.0131 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.0245 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.0353 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.0623 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.0747 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.0866 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.0984 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.1122 	EXP 	sam_aro: markerPos = np.float64(1.9456066945606696)
+114.1158 	DATA 	Mouse:  Left button up, pos=(297,497)
+114.1245 	EXP 	sam_aro: markerPos = 2.0
+115.6988 	DATA 	Mouse: Left button down, pos=(1157,242)
+115.7083 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7200 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7319 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7449 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7569 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7686 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7810 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7954 	EXP 	sam_dom: markerPos = np.float64(7.9428172942817294)
+115.7986 	DATA 	Mouse:  Left button up, pos=(1157,242)
+115.8072 	EXP 	sam_dom: markerPos = 8.0
+116.4204 	EXP 	Device response: <KeyPress from None: t=116.41232104100004, value=space, duration=None>
+116.4223 	DATA 	Keypress: space
+116.4928 	EXP 	Device response: <KeyPress from None: t=116.41232104100004, value=space, duration=0.07140724999999293>
+116.4946 	EXP 	New trial (rep=0, index=3): <Trial 3 (3 in rep 0) data={'proba': np.int64(4), 'stim_id': 'D', 'wariant': 'barwny', 'image': 'stimuli/P3_D_twarz_zimna.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(1), 'pauza_po': np.int64(0), 'thisN': 3, 'thisTrialN': 3, 'thisRepN': 0}>
+116.4955 	INFO 	Keyboard events cleared
+116.5603 	EXP 	sam_val_q: autoDraw = False
+116.5603 	EXP 	sam_val: autoDraw = False
+116.5603 	EXP 	sam_aro_q: autoDraw = False
+116.5603 	EXP 	sam_aro: autoDraw = False
+116.5603 	EXP 	sam_dom_q: autoDraw = False
+116.5603 	EXP 	sam_dom: autoDraw = False
+116.5603 	EXP 	sam_hint: autoDraw = False
+116.5603 	EXP 	pauza_text: autoDraw = False
+116.5603 	EXP 	gate_text: autoDraw = False
+116.5603 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna.png'
+116.5603 	EXP 	stim: autoDraw = True
+120.5598 	EXP 	stim: autoDraw = False
+120.5598 	EXP 	stim: autoDraw = False
+120.5598 	EXP 	blank: autoDraw = True
+121.5524 	INFO 	Keyboard events cleared
+121.5767 	EXP 	blank: autoDraw = False
+121.5767 	EXP 	blank: autoDraw = False
+121.5767 	EXP 	sam_val: markerPos = None
+121.5767 	EXP 	sam_val: markerPos = None
+121.5767 	EXP 	sam_aro: markerPos = None
+121.5767 	EXP 	sam_aro: markerPos = None
+121.5767 	EXP 	sam_dom: markerPos = None
+121.5767 	EXP 	sam_dom: markerPos = None
+121.5767 	EXP 	sam_val_q: autoDraw = True
+121.5767 	EXP 	sam_val: autoDraw = True
+121.5767 	EXP 	sam_aro_q: autoDraw = True
+121.5767 	EXP 	sam_aro: autoDraw = True
+121.5767 	EXP 	sam_dom_q: autoDraw = True
+121.5767 	EXP 	sam_dom: autoDraw = True
+121.5767 	EXP 	sam_hint: autoDraw = True
+123.9215 	DATA 	Mouse: Left button down, pos=(888,754)
+123.9310 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+123.9458 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+123.9564 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+123.9676 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+123.9793 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+123.9909 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+124.0026 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+124.0290 	EXP 	sam_val: markerPos = np.float64(6.066945606694561)
+124.0321 	DATA 	Mouse:  Left button up, pos=(888,754)
+124.0408 	EXP 	sam_val: markerPos = 6.0
+125.5655 	DATA 	Mouse: Left button down, pos=(272,488)
+125.5734 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.5851 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.5969 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6084 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6199 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6317 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6453 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6572 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6686 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6956 	EXP 	sam_aro: markerPos = np.float64(1.7642956764295676)
+125.6989 	DATA 	Mouse:  Left button up, pos=(271,488)
+125.7077 	EXP 	sam_aro: markerPos = 2.0
+126.7377 	DATA 	Mouse: Left button down, pos=(754,260)
+126.7476 	EXP 	sam_dom: markerPos = np.float64(5.132496513249651)
+126.7622 	EXP 	sam_dom: markerPos = np.float64(5.132496513249651)
+126.7737 	EXP 	sam_dom: markerPos = np.float64(5.132496513249651)
+126.7852 	EXP 	sam_dom: markerPos = np.float64(5.132496513249651)
+126.8123 	EXP 	sam_dom: markerPos = np.float64(5.132496513249651)
+126.8154 	DATA 	Mouse:  Left button up, pos=(754,260)
+126.8242 	EXP 	sam_dom: markerPos = 5.0
+127.3934 	EXP 	Device response: <KeyPress from None: t=127.38852970799985, value=space, duration=None>
+127.3957 	DATA 	Keypress: space
+127.4763 	EXP 	Device response: <KeyPress from None: t=127.38852970799985, value=space, duration=0.08030345800011673>
+127.4783 	EXP 	New trial (rep=0, index=4): <Trial 4 (4 in rep 0) data={'proba': np.int64(5), 'stim_id': 'B_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_B_pejzaz_zimna_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(2), 'pauza_po': np.int64(0), 'thisN': 4, 'thisTrialN': 4, 'thisRepN': 0}>
+127.4793 	INFO 	Keyboard events cleared
+127.5383 	EXP 	sam_val_q: autoDraw = False
+127.5383 	EXP 	sam_val: autoDraw = False
+127.5383 	EXP 	sam_aro_q: autoDraw = False
+127.5383 	EXP 	sam_aro: autoDraw = False
+127.5383 	EXP 	sam_dom_q: autoDraw = False
+127.5383 	EXP 	sam_dom: autoDraw = False
+127.5383 	EXP 	sam_hint: autoDraw = False
+127.5383 	EXP 	pauza_text: autoDraw = False
+127.5383 	EXP 	gate_text: autoDraw = False
+127.5383 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna_achro.png'
+127.5383 	EXP 	stim: autoDraw = True
+131.5462 	EXP 	stim: autoDraw = False
+131.5462 	EXP 	blank: autoDraw = True
+132.5319 	INFO 	Keyboard events cleared
+132.5584 	EXP 	blank: autoDraw = False
+132.5584 	EXP 	sam_val: markerPos = None
+132.5584 	EXP 	sam_val: markerPos = None
+132.5584 	EXP 	sam_aro: markerPos = None
+132.5584 	EXP 	sam_aro: markerPos = None
+132.5584 	EXP 	sam_dom: markerPos = None
+132.5584 	EXP 	sam_dom: markerPos = None
+132.5584 	EXP 	sam_val_q: autoDraw = True
+132.5584 	EXP 	sam_val: autoDraw = True
+132.5584 	EXP 	sam_aro_q: autoDraw = True
+132.5584 	EXP 	sam_aro: autoDraw = True
+132.5584 	EXP 	sam_dom_q: autoDraw = True
+132.5584 	EXP 	sam_dom: autoDraw = True
+132.5584 	EXP 	sam_hint: autoDraw = True
+135.0876 	DATA 	Mouse: Left button down, pos=(591,740)
+135.1124 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1244 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1362 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1483 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1617 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1736 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1851 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.1968 	EXP 	sam_val: markerPos = np.float64(3.99581589958159)
+135.2002 	DATA 	Mouse:  Left button up, pos=(591,740)
+135.2088 	EXP 	sam_val: markerPos = 4.0
+137.4002 	DATA 	Mouse: Left button down, pos=(868,486)
+137.4094 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.4212 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.4325 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.4449 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.4564 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.4682 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.4957 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.5082 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.5151 	DATA 	Mouse:  Left button up, pos=(868,486)
+137.5208 	EXP 	sam_aro: markerPos = np.float64(5.927475592747559)
+137.5328 	EXP 	sam_aro: markerPos = 6.0
+138.5989 	DATA 	Mouse: Left button down, pos=(452,243)
+138.6081 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6194 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6318 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6452 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6570 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6685 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6957 	EXP 	sam_dom: markerPos = np.float64(3.0264993026499303)
+138.6994 	DATA 	Mouse:  Left button up, pos=(452,243)
+138.7083 	EXP 	sam_dom: markerPos = 3.0
+139.1484 	EXP 	Device response: <KeyPress from None: t=139.14713666600005, value=space, duration=None>
+139.1518 	DATA 	Keypress: space
+139.2426 	EXP 	Device response: <KeyPress from None: t=139.14713666600005, value=space, duration=0.09299641699999484>
+139.2443 	EXP 	New trial (rep=0, index=5): <Trial 5 (5 in rep 0) data={'proba': np.int64(6), 'stim_id': 'C_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_C_twarz_ciepla_achro.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(2), 'pauza_po': np.int64(0), 'thisN': 5, 'thisTrialN': 5, 'thisRepN': 0}>
+139.2455 	INFO 	Keyboard events cleared
+139.2976 	EXP 	sam_val_q: autoDraw = False
+139.2976 	EXP 	sam_val: autoDraw = False
+139.2976 	EXP 	sam_aro_q: autoDraw = False
+139.2976 	EXP 	sam_aro: autoDraw = False
+139.2976 	EXP 	sam_dom_q: autoDraw = False
+139.2976 	EXP 	sam_dom: autoDraw = False
+139.2976 	EXP 	sam_hint: autoDraw = False
+139.2976 	EXP 	pauza_text: autoDraw = False
+139.2976 	EXP 	gate_text: autoDraw = False
+139.2976 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla_achro.png'
+139.2976 	EXP 	stim: autoDraw = True
+143.2959 	EXP 	stim: autoDraw = False
+143.2959 	EXP 	stim: autoDraw = False
+143.2959 	EXP 	blank: autoDraw = True
+144.2863 	INFO 	Keyboard events cleared
+144.3124 	EXP 	blank: autoDraw = False
+144.3124 	EXP 	blank: autoDraw = False
+144.3124 	EXP 	sam_val: markerPos = None
+144.3124 	EXP 	sam_val: markerPos = None
+144.3124 	EXP 	sam_aro: markerPos = None
+144.3124 	EXP 	sam_aro: markerPos = None
+144.3124 	EXP 	sam_dom: markerPos = None
+144.3124 	EXP 	sam_dom: markerPos = None
+144.3124 	EXP 	sam_val_q: autoDraw = True
+144.3124 	EXP 	sam_val: autoDraw = True
+144.3124 	EXP 	sam_aro_q: autoDraw = True
+144.3124 	EXP 	sam_aro: autoDraw = True
+144.3124 	EXP 	sam_dom_q: autoDraw = True
+144.3124 	EXP 	sam_dom: autoDraw = True
+144.3124 	EXP 	sam_hint: autoDraw = True
+145.7363 	DATA 	Mouse: Left button down, pos=(295,747)
+145.7457 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.7569 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.7679 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.7797 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.7914 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.8030 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.8148 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.8292 	EXP 	sam_val: markerPos = np.float64(1.9316596931659693)
+145.8317 	DATA 	Mouse:  Left button up, pos=(295,747)
+145.8406 	EXP 	sam_val: markerPos = 2.0
+148.1042 	DATA 	Mouse: Left button down, pos=(859,503)
+148.1290 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.1417 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.1540 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.1660 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.1787 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.1905 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.2026 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.2152 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.2285 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.2401 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.2521 	EXP 	sam_aro: markerPos = np.float64(5.864714086471409)
+148.2554 	DATA 	Mouse:  Left button up, pos=(859,503)
+148.2648 	EXP 	sam_aro: markerPos = 6.0
+149.4980 	DATA 	Mouse: Left button down, pos=(293,246)
+149.5073 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5187 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5455 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5576 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5697 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5817 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5952 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+149.5984 	DATA 	Mouse:  Left button up, pos=(293,246)
+149.6070 	EXP 	sam_dom: markerPos = 2.0
+150.3003 	EXP 	Device response: <KeyPress from None: t=150.29530891599984, value=space, duration=None>
+150.3022 	DATA 	Keypress: space
+150.4430 	EXP 	Device response: <KeyPress from None: t=150.29530891599984, value=space, duration=0.13646487500000148>
+150.4447 	EXP 	New trial (rep=0, index=6): <Trial 6 (6 in rep 0) data={'proba': np.int64(7), 'stim_id': 'D_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_D_twarz_zimna_achro.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(2), 'pauza_po': np.int64(0), 'thisN': 6, 'thisTrialN': 6, 'thisRepN': 0}>
+150.4457 	INFO 	Keyboard events cleared
+150.4990 	EXP 	sam_val_q: autoDraw = False
+150.4990 	EXP 	sam_val: autoDraw = False
+150.4990 	EXP 	sam_aro_q: autoDraw = False
+150.4990 	EXP 	sam_aro: autoDraw = False
+150.4990 	EXP 	sam_dom_q: autoDraw = False
+150.4990 	EXP 	sam_dom: autoDraw = False
+150.4990 	EXP 	sam_hint: autoDraw = False
+150.4990 	EXP 	pauza_text: autoDraw = False
+150.4990 	EXP 	gate_text: autoDraw = False
+150.4990 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna_achro.png'
+150.4990 	EXP 	stim: autoDraw = True
+154.5019 	EXP 	stim: autoDraw = False
+154.5019 	EXP 	blank: autoDraw = True
+155.4992 	INFO 	Keyboard events cleared
+155.5246 	EXP 	blank: autoDraw = False
+155.5246 	EXP 	sam_val: markerPos = None
+155.5246 	EXP 	sam_val: markerPos = None
+155.5246 	EXP 	sam_aro: markerPos = None
+155.5246 	EXP 	sam_aro: markerPos = None
+155.5246 	EXP 	sam_dom: markerPos = None
+155.5246 	EXP 	sam_dom: markerPos = None
+155.5246 	EXP 	sam_val_q: autoDraw = True
+155.5246 	EXP 	sam_val: autoDraw = True
+155.5246 	EXP 	sam_aro_q: autoDraw = True
+155.5246 	EXP 	sam_aro: autoDraw = True
+155.5246 	EXP 	sam_dom_q: autoDraw = True
+155.5246 	EXP 	sam_dom: autoDraw = True
+155.5246 	EXP 	sam_hint: autoDraw = True
+156.7812 	DATA 	Mouse: Left button down, pos=(310,743)
+156.7984 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8118 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8231 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8350 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8623 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8745 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8826 	DATA 	Mouse:  Left button up, pos=(310,742)
+156.8870 	EXP 	sam_val: markerPos = np.float64(2.0362622036262206)
+156.8982 	EXP 	sam_val: markerPos = 2.0
+158.5157 	DATA 	Mouse: Left button down, pos=(746,489)
+158.5259 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.5370 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.5491 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.5617 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.5739 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.5859 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.5983 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.6117 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+158.6152 	DATA 	Mouse:  Left button up, pos=(746,489)
+158.6239 	EXP 	sam_aro: markerPos = 5.0
+159.6149 	DATA 	Mouse: Left button down, pos=(886,479)
+159.6239 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.6351 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.6622 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.6744 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.6866 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.6983 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.7122 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.7242 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.7364 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.7479 	EXP 	sam_aro: markerPos = np.float64(6.052998605299861)
+159.7508 	DATA 	Mouse:  Left button up, pos=(886,479)
+159.7623 	EXP 	sam_aro: markerPos = 6.0
+161.2497 	DATA 	Mouse: Left button down, pos=(286,253)
+161.2587 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.2707 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.2824 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.2948 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3061 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3175 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3296 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3415 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3536 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3649 	EXP 	sam_dom: markerPos = np.float64(1.868898186889819)
+161.3682 	DATA 	Mouse:  Left button up, pos=(286,253)
+161.3786 	EXP 	sam_dom: markerPos = 2.0
+161.9603 	EXP 	Device response: <KeyPress from None: t=161.95283949999998, value=space, duration=None>
+161.9626 	DATA 	Keypress: space
+162.0543 	EXP 	Device response: <KeyPress from None: t=161.95283949999998, value=space, duration=0.10015637499986951>
+162.0560 	EXP 	New trial (rep=0, index=7): <Trial 7 (7 in rep 0) data={'proba': np.int64(8), 'stim_id': 'A_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_A_pejzaz_ciepla_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(2), 'pauza_po': np.int64(0), 'thisN': 7, 'thisTrialN': 7, 'thisRepN': 0}>
+162.0569 	INFO 	Keyboard events cleared
+162.1186 	EXP 	sam_val_q: autoDraw = False
+162.1186 	EXP 	sam_val: autoDraw = False
+162.1186 	EXP 	sam_aro_q: autoDraw = False
+162.1186 	EXP 	sam_aro: autoDraw = False
+162.1186 	EXP 	sam_dom_q: autoDraw = False
+162.1186 	EXP 	sam_dom: autoDraw = False
+162.1186 	EXP 	sam_hint: autoDraw = False
+162.1186 	EXP 	pauza_text: autoDraw = False
+162.1186 	EXP 	gate_text: autoDraw = False
+162.1186 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla_achro.png'
+162.1186 	EXP 	stim: autoDraw = True
+166.1226 	EXP 	stim: autoDraw = False
+166.1226 	EXP 	blank: autoDraw = True
+167.1161 	INFO 	Keyboard events cleared
+167.1436 	EXP 	blank: autoDraw = False
+167.1436 	EXP 	sam_val: markerPos = None
+167.1436 	EXP 	sam_val: markerPos = None
+167.1436 	EXP 	sam_aro: markerPos = None
+167.1436 	EXP 	sam_aro: markerPos = None
+167.1436 	EXP 	sam_dom: markerPos = None
+167.1436 	EXP 	sam_dom: markerPos = None
+167.1436 	EXP 	sam_val_q: autoDraw = True
+167.1436 	EXP 	sam_val: autoDraw = True
+167.1436 	EXP 	sam_aro_q: autoDraw = True
+167.1436 	EXP 	sam_aro: autoDraw = True
+167.1436 	EXP 	sam_dom_q: autoDraw = True
+167.1436 	EXP 	sam_dom: autoDraw = True
+167.1436 	EXP 	sam_hint: autoDraw = True
+168.2340 	DATA 	Mouse: Left button down, pos=(289,747)
+168.2456 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.2568 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.2677 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.2799 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.2914 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.3033 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.3148 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.3289 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.3407 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.3486 	DATA 	Mouse:  Left button up, pos=(289,747)
+168.3530 	EXP 	sam_val: markerPos = np.float64(1.8898186889818689)
+168.3650 	EXP 	sam_val: markerPos = 2.0
+170.0317 	DATA 	Mouse: Left button down, pos=(863,497)
+170.0411 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.0529 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.0650 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.0788 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.0907 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.1022 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.1145 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.1285 	EXP 	sam_aro: markerPos = np.float64(5.892608089260809)
+170.1315 	DATA 	Mouse:  Left button up, pos=(863,497)
+170.1399 	EXP 	sam_aro: markerPos = 6.0
+171.0037 	DATA 	Mouse: Left button down, pos=(323,240)
+171.0136 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0257 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0379 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0497 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0622 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0742 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0858 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.0980 	EXP 	sam_dom: markerPos = np.float64(2.1269177126917715)
+171.1012 	DATA 	Mouse:  Left button up, pos=(323,240)
+171.1121 	EXP 	sam_dom: markerPos = 2.0
+171.5603 	EXP 	Device response: <KeyPress from None: t=171.55594083300002, value=space, duration=None>
+171.5626 	DATA 	Keypress: space
+171.6491 	EXP 	Device response: <KeyPress from None: t=171.55594083300002, value=space, duration=0.09203070799981106>
+171.6621 	EXP 	New trial (rep=0, index=8): <Trial 8 (8 in rep 0) data={'proba': np.int64(9), 'stim_id': 'C', 'wariant': 'barwny', 'image': 'stimuli/P3_C_twarz_ciepla.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(3), 'pauza_po': np.int64(0), 'thisN': 8, 'thisTrialN': 8, 'thisRepN': 0}>
+171.6631 	INFO 	Keyboard events cleared
+171.7244 	EXP 	sam_val_q: autoDraw = False
+171.7244 	EXP 	sam_val: autoDraw = False
+171.7244 	EXP 	sam_aro_q: autoDraw = False
+171.7244 	EXP 	sam_aro: autoDraw = False
+171.7244 	EXP 	sam_dom_q: autoDraw = False
+171.7244 	EXP 	sam_dom: autoDraw = False
+171.7244 	EXP 	sam_hint: autoDraw = False
+171.7244 	EXP 	pauza_text: autoDraw = False
+171.7244 	EXP 	gate_text: autoDraw = False
+171.7244 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla.png'
+171.7244 	EXP 	stim: autoDraw = True
+175.7241 	EXP 	stim: autoDraw = False
+175.7241 	EXP 	stim: autoDraw = False
+175.7241 	EXP 	blank: autoDraw = True
+176.7196 	INFO 	Keyboard events cleared
+176.7435 	EXP 	blank: autoDraw = False
+176.7435 	EXP 	blank: autoDraw = False
+176.7435 	EXP 	sam_val: markerPos = None
+176.7435 	EXP 	sam_val: markerPos = None
+176.7435 	EXP 	sam_aro: markerPos = None
+176.7435 	EXP 	sam_aro: markerPos = None
+176.7435 	EXP 	sam_dom: markerPos = None
+176.7435 	EXP 	sam_dom: markerPos = None
+176.7435 	EXP 	sam_val_q: autoDraw = True
+176.7435 	EXP 	sam_val: autoDraw = True
+176.7435 	EXP 	sam_aro_q: autoDraw = True
+176.7435 	EXP 	sam_aro: autoDraw = True
+176.7435 	EXP 	sam_dom_q: autoDraw = True
+176.7435 	EXP 	sam_dom: autoDraw = True
+176.7435 	EXP 	sam_hint: autoDraw = True
+179.7035 	DATA 	Mouse: Left button down, pos=(872,739)
+179.7129 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7243 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7362 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7481 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7622 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7734 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7846 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.7965 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.8081 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.8159 	DATA 	Mouse:  Left button up, pos=(872,739)
+179.8202 	EXP 	sam_val: markerPos = np.float64(5.955369595536959)
+179.8316 	EXP 	sam_val: markerPos = 6.0
+180.8379 	DATA 	Mouse: Left button down, pos=(320,485)
+180.8479 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.8618 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.8730 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.8844 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.8965 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.9080 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.9199 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.9315 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.9455 	EXP 	sam_aro: markerPos = np.float64(2.105997210599721)
+180.9486 	DATA 	Mouse:  Left button up, pos=(320,485)
+180.9573 	EXP 	sam_aro: markerPos = 2.0
+182.3817 	DATA 	Mouse: Left button down, pos=(1061,253)
+182.3908 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4020 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4144 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4289 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4399 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4513 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4633 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4755 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4872 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.4983 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.5118 	EXP 	sam_dom: markerPos = np.float64(7.273361227336123)
+182.5153 	DATA 	Mouse:  Left button up, pos=(1061,253)
+182.5239 	EXP 	sam_dom: markerPos = 7.0
+182.8147 	EXP 	Device response: <KeyPress from None: t=182.80936124999994, value=space, duration=None>
+182.8167 	DATA 	Keypress: space
+182.9149 	EXP 	Device response: <KeyPress from None: t=182.80936124999994, value=space, duration=0.08917854099991018>
+182.9166 	EXP 	New trial (rep=0, index=9): <Trial 9 (9 in rep 0) data={'proba': np.int64(10), 'stim_id': 'D', 'wariant': 'barwny', 'image': 'stimuli/P3_D_twarz_zimna.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(3), 'pauza_po': np.int64(0), 'thisN': 9, 'thisTrialN': 9, 'thisRepN': 0}>
+182.9176 	INFO 	Keyboard events cleared
+182.9833 	EXP 	sam_val_q: autoDraw = False
+182.9833 	EXP 	sam_val: autoDraw = False
+182.9833 	EXP 	sam_aro_q: autoDraw = False
+182.9833 	EXP 	sam_aro: autoDraw = False
+182.9833 	EXP 	sam_dom_q: autoDraw = False
+182.9833 	EXP 	sam_dom: autoDraw = False
+182.9833 	EXP 	sam_hint: autoDraw = False
+182.9833 	EXP 	pauza_text: autoDraw = False
+182.9833 	EXP 	gate_text: autoDraw = False
+182.9833 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna.png'
+182.9833 	EXP 	stim: autoDraw = True
+186.9874 	EXP 	stim: autoDraw = False
+186.9874 	EXP 	stim: autoDraw = False
+186.9874 	EXP 	blank: autoDraw = True
+187.9794 	INFO 	Keyboard events cleared
+188.0055 	EXP 	blank: autoDraw = False
+188.0055 	EXP 	blank: autoDraw = False
+188.0055 	EXP 	sam_val: markerPos = None
+188.0055 	EXP 	sam_val: markerPos = None
+188.0055 	EXP 	sam_aro: markerPos = None
+188.0055 	EXP 	sam_aro: markerPos = None
+188.0055 	EXP 	sam_dom: markerPos = None
+188.0055 	EXP 	sam_dom: markerPos = None
+188.0055 	EXP 	sam_val_q: autoDraw = True
+188.0055 	EXP 	sam_val: autoDraw = True
+188.0055 	EXP 	sam_aro_q: autoDraw = True
+188.0055 	EXP 	sam_aro: autoDraw = True
+188.0055 	EXP 	sam_dom_q: autoDraw = True
+188.0055 	EXP 	sam_dom: autoDraw = True
+188.0055 	EXP 	sam_hint: autoDraw = True
+192.5197 	DATA 	Mouse: Left button down, pos=(879,744)
+192.5293 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.5407 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.5516 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.5789 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.5910 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.6032 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.6148 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.6284 	EXP 	sam_val: markerPos = np.float64(6.00418410041841)
+192.6319 	DATA 	Mouse:  Left button up, pos=(879,744)
+192.6410 	EXP 	sam_val: markerPos = 6.0
+194.7215 	DATA 	Mouse: Left button down, pos=(312,489)
+194.7312 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.7454 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.7568 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.7683 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.7957 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.8080 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.8200 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.8317 	EXP 	sam_aro: markerPos = np.float64(2.0502092050209204)
+194.8353 	DATA 	Mouse:  Left button up, pos=(312,489)
+194.8447 	EXP 	sam_aro: markerPos = 2.0
+197.1377 	DATA 	Mouse: Left button down, pos=(868,238)
+197.1477 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.1619 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.1727 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.1840 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.1957 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2075 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2192 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2313 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2452 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2564 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2678 	EXP 	sam_dom: markerPos = np.float64(5.927475592747559)
+197.2708 	DATA 	Mouse:  Left button up, pos=(868,238)
+197.2797 	EXP 	sam_dom: markerPos = 6.0
+197.5820 	EXP 	Device response: <KeyPress from None: t=197.58092062499986, value=space, duration=None>
+197.5844 	DATA 	Keypress: space
+197.6761 	EXP 	Device response: <KeyPress from None: t=197.58092062499986, value=space, duration=0.08825133300001653>
+197.6779 	EXP 	New trial (rep=0, index=10): <Trial 10 (10 in rep 0) data={'proba': np.int64(11), 'stim_id': 'A', 'wariant': 'barwny', 'image': 'stimuli/P3_A_pejzaz_ciepla.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(3), 'pauza_po': np.int64(0), 'thisN': 10, 'thisTrialN': 10, 'thisRepN': 0}>
+197.6789 	INFO 	Keyboard events cleared
+197.7543 	EXP 	sam_val_q: autoDraw = False
+197.7543 	EXP 	sam_val: autoDraw = False
+197.7543 	EXP 	sam_aro_q: autoDraw = False
+197.7543 	EXP 	sam_aro: autoDraw = False
+197.7543 	EXP 	sam_dom_q: autoDraw = False
+197.7543 	EXP 	sam_dom: autoDraw = False
+197.7543 	EXP 	sam_hint: autoDraw = False
+197.7543 	EXP 	pauza_text: autoDraw = False
+197.7543 	EXP 	gate_text: autoDraw = False
+197.7543 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla.png'
+197.7543 	EXP 	stim: autoDraw = True
+201.7587 	EXP 	stim: autoDraw = False
+201.7587 	EXP 	blank: autoDraw = True
+202.7513 	INFO 	Keyboard events cleared
+202.7787 	EXP 	blank: autoDraw = False
+202.7787 	EXP 	sam_val: markerPos = None
+202.7787 	EXP 	sam_val: markerPos = None
+202.7787 	EXP 	sam_aro: markerPos = None
+202.7787 	EXP 	sam_aro: markerPos = None
+202.7787 	EXP 	sam_dom: markerPos = None
+202.7787 	EXP 	sam_dom: markerPos = None
+202.7787 	EXP 	sam_val_q: autoDraw = True
+202.7787 	EXP 	sam_val: autoDraw = True
+202.7787 	EXP 	sam_aro_q: autoDraw = True
+202.7787 	EXP 	sam_aro: autoDraw = True
+202.7787 	EXP 	sam_dom_q: autoDraw = True
+202.7787 	EXP 	sam_dom: autoDraw = True
+202.7787 	EXP 	sam_hint: autoDraw = True
+205.6652 	DATA 	Mouse: Left button down, pos=(884,748)
+205.6741 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.6858 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.6978 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7121 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7233 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7345 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7622 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7744 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7822 	DATA 	Mouse:  Left button up, pos=(884,748)
+205.7865 	EXP 	sam_val: markerPos = np.float64(6.03905160390516)
+205.7981 	EXP 	sam_val: markerPos = 6.0
+207.1661 	DATA 	Mouse: Left button down, pos=(302,487)
+207.1757 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.1877 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.1995 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2122 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2240 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2355 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2476 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2622 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2738 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2816 	DATA 	Mouse:  Left button up, pos=(302,487)
+207.2860 	EXP 	sam_aro: markerPos = np.float64(1.9804741980474199)
+207.2982 	EXP 	sam_aro: markerPos = 2.0
+208.5377 	DATA 	Mouse: Left button down, pos=(730,241)
+208.5622 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.5742 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.5860 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.5983 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.6115 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.6236 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.6357 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.6478 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.6622 	EXP 	sam_dom: markerPos = np.float64(4.96513249651325)
+208.6646 	DATA 	Mouse:  Left button up, pos=(730,241)
+208.6735 	EXP 	sam_dom: markerPos = 5.0
+209.1379 	EXP 	Device response: <KeyPress from None: t=209.13655854099989, value=space, duration=None>
+209.1402 	DATA 	Keypress: space
+209.2437 	EXP 	Device response: <KeyPress from None: t=209.13655854099989, value=space, duration=0.0963273750001008>
+209.2455 	EXP 	New trial (rep=0, index=11): <Trial 11 (11 in rep 0) data={'proba': np.int64(12), 'stim_id': 'B', 'wariant': 'barwny', 'image': 'stimuli/P3_B_pejzaz_zimna.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(3), 'pauza_po': np.int64(0), 'thisN': 11, 'thisTrialN': 11, 'thisRepN': 0}>
+209.2464 	INFO 	Keyboard events cleared
+209.3194 	EXP 	sam_val_q: autoDraw = False
+209.3194 	EXP 	sam_val: autoDraw = False
+209.3194 	EXP 	sam_aro_q: autoDraw = False
+209.3194 	EXP 	sam_aro: autoDraw = False
+209.3194 	EXP 	sam_dom_q: autoDraw = False
+209.3194 	EXP 	sam_dom: autoDraw = False
+209.3194 	EXP 	sam_hint: autoDraw = False
+209.3194 	EXP 	pauza_text: autoDraw = False
+209.3194 	EXP 	gate_text: autoDraw = False
+209.3194 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna.png'
+209.3194 	EXP 	stim: autoDraw = True
+213.3172 	EXP 	stim: autoDraw = False
+213.3172 	EXP 	stim: autoDraw = False
+213.3172 	EXP 	blank: autoDraw = True
+214.3122 	INFO 	Keyboard events cleared
+214.3415 	EXP 	blank: autoDraw = False
+214.3415 	EXP 	blank: autoDraw = False
+214.3415 	EXP 	sam_val: markerPos = None
+214.3415 	EXP 	sam_val: markerPos = None
+214.3415 	EXP 	sam_aro: markerPos = None
+214.3415 	EXP 	sam_aro: markerPos = None
+214.3415 	EXP 	sam_dom: markerPos = None
+214.3415 	EXP 	sam_dom: markerPos = None
+214.3415 	EXP 	sam_val_q: autoDraw = True
+214.3415 	EXP 	sam_val: autoDraw = True
+214.3415 	EXP 	sam_aro_q: autoDraw = True
+214.3415 	EXP 	sam_aro: autoDraw = True
+214.3415 	EXP 	sam_dom_q: autoDraw = True
+214.3415 	EXP 	sam_dom: autoDraw = True
+214.3415 	EXP 	sam_hint: autoDraw = True
+216.3706 	DATA 	Mouse: Left button down, pos=(722,742)
+216.3801 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.3921 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4038 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4147 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4290 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4392 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4512 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4624 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4731 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4850 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.4974 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.5122 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.5230 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.5339 	EXP 	sam_val: markerPos = np.float64(4.9093444909344495)
+216.5369 	DATA 	Mouse:  Left button up, pos=(722,742)
+216.5460 	EXP 	sam_val: markerPos = 5.0
+217.5530 	DATA 	Mouse: Left button down, pos=(611,760)
+217.5625 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.5745 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.5861 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.5981 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6119 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6227 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6330 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6448 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6552 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6665 	EXP 	sam_val: markerPos = np.float64(4.135285913528591)
+217.6696 	DATA 	Mouse:  Left button up, pos=(611,760)
+217.6788 	EXP 	sam_val: markerPos = 4.0
+221.3678 	DATA 	Mouse: Left button down, pos=(443,485)
+221.3782 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.3897 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4012 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4286 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4405 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4528 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4648 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4787 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.4898 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.5014 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.5289 	EXP 	sam_aro: markerPos = np.float64(2.96373779637378)
+221.5319 	DATA 	Mouse:  Left button up, pos=(443,485)
+221.5410 	EXP 	sam_aro: markerPos = 3.0
+223.2534 	DATA 	Mouse: Left button down, pos=(579,247)
+223.2631 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.2753 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.2874 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.2989 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.3116 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.3235 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.3352 	EXP 	sam_dom: markerPos = np.float64(3.912133891213389)
+223.3385 	DATA 	Mouse:  Left button up, pos=(579,247)
+223.3479 	EXP 	sam_dom: markerPos = 4.0
+223.5936 	EXP 	Device response: <KeyPress from None: t=223.59126587499986, value=space, duration=None>
+223.5974 	DATA 	Keypress: space
+223.6814 	EXP 	Device response: <KeyPress from None: t=223.59126587499986, value=space, duration=0.08754604099999597>
+223.6830 	EXP 	New trial (rep=0, index=12): <Trial 12 (12 in rep 0) data={'proba': np.int64(13), 'stim_id': 'D_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_D_twarz_zimna_achro.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(4), 'pauza_po': np.int64(0), 'thisN': 12, 'thisTrialN': 12, 'thisRepN': 0}>
+223.6839 	INFO 	Keyboard events cleared
+223.7362 	EXP 	sam_val_q: autoDraw = False
+223.7362 	EXP 	sam_val: autoDraw = False
+223.7362 	EXP 	sam_aro_q: autoDraw = False
+223.7362 	EXP 	sam_aro: autoDraw = False
+223.7362 	EXP 	sam_dom_q: autoDraw = False
+223.7362 	EXP 	sam_dom: autoDraw = False
+223.7362 	EXP 	sam_hint: autoDraw = False
+223.7362 	EXP 	pauza_text: autoDraw = False
+223.7362 	EXP 	gate_text: autoDraw = False
+223.7362 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna_achro.png'
+223.7362 	EXP 	stim: autoDraw = True
+227.7463 	EXP 	stim: autoDraw = False
+227.7463 	EXP 	stim: autoDraw = False
+227.7463 	EXP 	blank: autoDraw = True
+228.7319 	INFO 	Keyboard events cleared
+228.7578 	EXP 	blank: autoDraw = False
+228.7578 	EXP 	sam_val: markerPos = None
+228.7578 	EXP 	sam_val: markerPos = None
+228.7578 	EXP 	sam_aro: markerPos = None
+228.7578 	EXP 	sam_aro: markerPos = None
+228.7578 	EXP 	sam_dom: markerPos = None
+228.7578 	EXP 	sam_dom: markerPos = None
+228.7578 	EXP 	sam_val_q: autoDraw = True
+228.7578 	EXP 	sam_val: autoDraw = True
+228.7578 	EXP 	sam_aro_q: autoDraw = True
+228.7578 	EXP 	sam_aro: autoDraw = True
+228.7578 	EXP 	sam_dom_q: autoDraw = True
+228.7578 	EXP 	sam_dom: autoDraw = True
+228.7578 	EXP 	sam_hint: autoDraw = True
+235.0510 	DATA 	Mouse: Left button down, pos=(337,733)
+235.0616 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.0738 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.0853 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.0977 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1121 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1232 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1346 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1465 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1581 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1650 	DATA 	Mouse:  Left button up, pos=(337,733)
+235.1697 	EXP 	sam_val: markerPos = np.float64(2.224546722454672)
+235.1816 	EXP 	sam_val: markerPos = 2.0
+239.5703 	DATA 	Mouse: Left button down, pos=(919,496)
+239.5801 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.5922 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6038 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6151 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6284 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6397 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6514 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6786 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6909 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.6990 	DATA 	Mouse:  Left button up, pos=(919,496)
+239.7034 	EXP 	sam_aro: markerPos = np.float64(6.283124128312413)
+239.7148 	EXP 	sam_aro: markerPos = 6.0
+241.5823 	DATA 	Mouse: Left button down, pos=(274,245)
+241.5919 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6037 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6158 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6283 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6402 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6518 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6642 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6789 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.6902 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.7020 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.7144 	EXP 	sam_dom: markerPos = np.float64(1.785216178521618)
+241.7173 	DATA 	Mouse:  Left button up, pos=(274,245)
+241.7286 	EXP 	sam_dom: markerPos = 2.0
+242.5431 	EXP 	Device response: <KeyPress from None: t=242.534885541, value=space, duration=None>
+242.5454 	DATA 	Keypress: space
+242.5922 	EXP 	Device response: <KeyPress from None: t=242.534885541, value=space, duration=0.0560013340000296>
+242.5940 	EXP 	New trial (rep=0, index=13): <Trial 13 (13 in rep 0) data={'proba': np.int64(14), 'stim_id': 'A_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_A_pejzaz_ciepla_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(4), 'pauza_po': np.int64(0), 'thisN': 13, 'thisTrialN': 13, 'thisRepN': 0}>
+242.5951 	INFO 	Keyboard events cleared
+242.6561 	EXP 	sam_val_q: autoDraw = False
+242.6561 	EXP 	sam_val: autoDraw = False
+242.6561 	EXP 	sam_aro_q: autoDraw = False
+242.6561 	EXP 	sam_aro: autoDraw = False
+242.6561 	EXP 	sam_dom_q: autoDraw = False
+242.6561 	EXP 	sam_dom: autoDraw = False
+242.6561 	EXP 	sam_hint: autoDraw = False
+242.6561 	EXP 	pauza_text: autoDraw = False
+242.6561 	EXP 	gate_text: autoDraw = False
+242.6561 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla_achro.png'
+242.6561 	EXP 	stim: autoDraw = True
+246.6578 	EXP 	stim: autoDraw = False
+246.6578 	EXP 	stim: autoDraw = False
+246.6578 	EXP 	blank: autoDraw = True
+247.6482 	INFO 	Keyboard events cleared
+247.6697 	EXP 	blank: autoDraw = False
+247.6697 	EXP 	blank: autoDraw = False
+247.6697 	EXP 	sam_val: markerPos = None
+247.6697 	EXP 	sam_val: markerPos = None
+247.6697 	EXP 	sam_aro: markerPos = None
+247.6697 	EXP 	sam_aro: markerPos = None
+247.6697 	EXP 	sam_dom: markerPos = None
+247.6697 	EXP 	sam_dom: markerPos = None
+247.6697 	EXP 	sam_val_q: autoDraw = True
+247.6697 	EXP 	sam_val: autoDraw = True
+247.6697 	EXP 	sam_aro_q: autoDraw = True
+247.6697 	EXP 	sam_aro: autoDraw = True
+247.6697 	EXP 	sam_dom_q: autoDraw = True
+247.6697 	EXP 	sam_dom: autoDraw = True
+247.6697 	EXP 	sam_hint: autoDraw = True
+248.5159 	DATA 	Mouse: Left button down, pos=(316,737)
+248.5251 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+248.5373 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+248.5493 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.5617 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.5735 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.5848 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.6121 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.6240 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.6358 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.6482 	EXP 	sam_val: markerPos = np.float64(2.071129707112971)
+248.6517 	DATA 	Mouse:  Left button up, pos=(315,737)
+248.6617 	EXP 	sam_val: markerPos = 2.0
+254.3331 	DATA 	Mouse: Left button down, pos=(752,498)
+254.3425 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.3544 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.3660 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.3780 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.3901 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.4016 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.4287 	EXP 	sam_aro: markerPos = np.float64(5.118549511854951)
+254.4326 	DATA 	Mouse:  Left button up, pos=(752,497)
+254.4419 	EXP 	sam_aro: markerPos = 5.0
+255.4992 	DATA 	Mouse: Left button down, pos=(330,219)
+255.6158 	DATA 	Mouse:  Left button up, pos=(330,219)
+256.0328 	DATA 	Mouse: Left button down, pos=(303,241)
+256.0424 	EXP 	sam_dom: markerPos = np.float64(1.98744769874477)
+256.0553 	EXP 	sam_dom: markerPos = np.float64(1.98744769874477)
+256.0676 	EXP 	sam_dom: markerPos = np.float64(1.98744769874477)
+256.0954 	EXP 	sam_dom: markerPos = np.float64(1.98744769874477)
+256.1075 	EXP 	sam_dom: markerPos = np.float64(1.98744769874477)
+256.1155 	DATA 	Mouse:  Left button up, pos=(303,241)
+256.1199 	EXP 	sam_dom: markerPos = np.float64(1.98744769874477)
+256.1314 	EXP 	sam_dom: markerPos = 2.0
+256.3979 	EXP 	Device response: <KeyPress from None: t=256.3782832909999, value=space, duration=None>
+256.3998 	DATA 	Keypress: space
+256.5051 	EXP 	Device response: <KeyPress from None: t=256.3782832909999, value=space, duration=0.11664083400000891>
+256.5068 	EXP 	New trial (rep=0, index=14): <Trial 14 (14 in rep 0) data={'proba': np.int64(15), 'stim_id': 'B_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_B_pejzaz_zimna_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(4), 'pauza_po': np.int64(1), 'thisN': 14, 'thisTrialN': 14, 'thisRepN': 0}>
+256.5077 	INFO 	Keyboard events cleared
+256.5634 	EXP 	sam_val_q: autoDraw = False
+256.5634 	EXP 	sam_val: autoDraw = False
+256.5634 	EXP 	sam_aro_q: autoDraw = False
+256.5634 	EXP 	sam_aro: autoDraw = False
+256.5634 	EXP 	sam_dom_q: autoDraw = False
+256.5634 	EXP 	sam_dom: autoDraw = False
+256.5634 	EXP 	sam_hint: autoDraw = False
+256.5634 	EXP 	pauza_text: autoDraw = False
+256.5634 	EXP 	gate_text: autoDraw = False
+256.5634 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna_achro.png'
+256.5634 	EXP 	stim: autoDraw = True
+260.5675 	EXP 	stim: autoDraw = False
+260.5675 	EXP 	stim: autoDraw = False
+260.5675 	EXP 	blank: autoDraw = True
+261.5660 	INFO 	Keyboard events cleared
+261.5947 	EXP 	blank: autoDraw = False
+261.5947 	EXP 	sam_val: markerPos = None
+261.5947 	EXP 	sam_val: markerPos = None
+261.5947 	EXP 	sam_aro: markerPos = None
+261.5947 	EXP 	sam_aro: markerPos = None
+261.5947 	EXP 	sam_dom: markerPos = None
+261.5947 	EXP 	sam_dom: markerPos = None
+261.5947 	EXP 	sam_val_q: autoDraw = True
+261.5947 	EXP 	sam_val: autoDraw = True
+261.5947 	EXP 	sam_aro_q: autoDraw = True
+261.5947 	EXP 	sam_aro: autoDraw = True
+261.5947 	EXP 	sam_dom_q: autoDraw = True
+261.5947 	EXP 	sam_dom: autoDraw = True
+261.5947 	EXP 	sam_hint: autoDraw = True
+263.2658 	DATA 	Mouse: Left button down, pos=(296,753)
+263.2749 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.2863 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.2982 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3123 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3241 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3357 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3477 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3620 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3731 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3849 	EXP 	sam_val: markerPos = np.float64(1.9386331938633194)
+263.3880 	DATA 	Mouse:  Left button up, pos=(296,753)
+263.4121 	EXP 	sam_val: markerPos = 2.0
+266.8220 	DATA 	Mouse: Left button down, pos=(726,504)
+266.8311 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.8447 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.8570 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.8692 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.8814 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.8951 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9073 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9191 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9315 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9452 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9570 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9649 	DATA 	Mouse:  Left button up, pos=(726,504)
+266.9693 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+266.9815 	EXP 	sam_aro: markerPos = 5.0
+267.7481 	DATA 	Mouse: Left button down, pos=(302,244)
+267.7648 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.7784 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.7906 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.8024 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.8148 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.8287 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.8404 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.8480 	DATA 	Mouse:  Left button up, pos=(302,244)
+267.8523 	EXP 	sam_dom: markerPos = np.float64(1.9804741980474199)
+267.8644 	EXP 	sam_dom: markerPos = 2.0
+268.1876 	EXP 	Device response: <KeyPress from None: t=268.1803527499999, value=space, duration=None>
+268.1896 	DATA 	Keypress: space
+268.2264 	EXP 	Device response: <KeyPress from None: t=268.1803527499999, value=space, duration=0.04476579100014533>
+268.2469 	INFO 	Keyboard events cleared
+268.2457 	EXP 	sam_val_q: autoDraw = False
+268.2457 	EXP 	sam_val: autoDraw = False
+268.2457 	EXP 	sam_aro_q: autoDraw = False
+268.2457 	EXP 	sam_aro: autoDraw = False
+268.2457 	EXP 	sam_dom_q: autoDraw = False
+268.2457 	EXP 	sam_dom: autoDraw = False
+268.2457 	EXP 	sam_hint: autoDraw = False
+268.2457 	EXP 	pauza_text: autoDraw = True
+331.9794 	EXP 	Device response: <KeyPress from None: t=331.97171991599976, value=space, duration=None>
+331.9813 	EXP 	New trial (rep=0, index=15): <Trial 15 (15 in rep 0) data={'proba': np.int64(16), 'stim_id': 'C_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_C_twarz_ciepla_achro.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(4), 'pauza_po': np.int64(0), 'thisN': 15, 'thisTrialN': 15, 'thisRepN': 0}>
+331.9822 	INFO 	Keyboard events cleared
+332.0538 	DATA 	Keypress: space
+332.0599 	EXP 	pauza_text: autoDraw = False
+332.0599 	EXP 	gate_text: autoDraw = False
+332.0599 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla_achro.png'
+332.0599 	EXP 	stim: autoDraw = True
+332.1614 	EXP 	Device response: <KeyPress from None: t=331.97171991599976, value=space, duration=0.18756233400017663>
+336.0595 	EXP 	stim: autoDraw = False
+336.0595 	EXP 	stim: autoDraw = False
+336.0595 	EXP 	blank: autoDraw = True
+337.0646 	INFO 	Keyboard events cleared
+337.0917 	EXP 	blank: autoDraw = False
+337.0917 	EXP 	sam_val: markerPos = None
+337.0917 	EXP 	sam_val: markerPos = None
+337.0917 	EXP 	sam_aro: markerPos = None
+337.0917 	EXP 	sam_aro: markerPos = None
+337.0917 	EXP 	sam_dom: markerPos = None
+337.0917 	EXP 	sam_dom: markerPos = None
+337.0917 	EXP 	sam_val_q: autoDraw = True
+337.0917 	EXP 	sam_val: autoDraw = True
+337.0917 	EXP 	sam_aro_q: autoDraw = True
+337.0917 	EXP 	sam_aro: autoDraw = True
+337.0917 	EXP 	sam_dom_q: autoDraw = True
+337.0917 	EXP 	sam_dom: autoDraw = True
+337.0917 	EXP 	sam_hint: autoDraw = True
+341.9656 	DATA 	Mouse: Left button down, pos=(316,732)
+341.9746 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+341.9863 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+341.9981 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0116 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0230 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0341 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0460 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0574 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0690 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0811 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+342.0843 	DATA 	Mouse:  Left button up, pos=(316,733)
+342.0948 	EXP 	sam_val: markerPos = 2.0
+343.4204 	DATA 	Mouse: Left button down, pos=(721,493)
+343.4301 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.4420 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.4537 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.4654 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.4781 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.4901 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5017 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5140 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5286 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5400 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5520 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5642 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5788 	EXP 	sam_aro: markerPos = np.float64(4.902370990237099)
+343.5820 	DATA 	Mouse:  Left button up, pos=(721,493)
+343.5905 	EXP 	sam_aro: markerPos = 5.0
+344.2483 	DATA 	Mouse: Left button down, pos=(312,249)
+344.2575 	EXP 	sam_dom: markerPos = np.float64(2.0502092050209204)
+344.2694 	EXP 	sam_dom: markerPos = np.float64(2.0502092050209204)
+344.2813 	EXP 	sam_dom: markerPos = np.float64(2.0502092050209204)
+344.2951 	EXP 	sam_dom: markerPos = np.float64(2.0502092050209204)
+344.3066 	EXP 	sam_dom: markerPos = np.float64(2.0502092050209204)
+344.3185 	EXP 	sam_dom: markerPos = np.float64(2.0502092050209204)
+344.3219 	DATA 	Mouse:  Left button up, pos=(312,249)
+344.3311 	EXP 	sam_dom: markerPos = 2.0
+344.6525 	DATA 	Keypress: space
+344.6617 	EXP 	Device response: <KeyPress from None: t=344.6489447910001, value=space, duration=None>
+344.7321 	EXP 	Device response: <KeyPress from None: t=344.6489447910001, value=space, duration=0.07220062499982305>
+344.7337 	EXP 	New trial (rep=0, index=16): <Trial 16 (16 in rep 0) data={'proba': np.int64(17), 'stim_id': 'A', 'wariant': 'barwny', 'image': 'stimuli/P3_A_pejzaz_ciepla.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(5), 'pauza_po': np.int64(0), 'thisN': 16, 'thisTrialN': 16, 'thisRepN': 0}>
+344.7346 	INFO 	Keyboard events cleared
+344.8072 	EXP 	sam_val_q: autoDraw = False
+344.8072 	EXP 	sam_val: autoDraw = False
+344.8072 	EXP 	sam_aro_q: autoDraw = False
+344.8072 	EXP 	sam_aro: autoDraw = False
+344.8072 	EXP 	sam_dom_q: autoDraw = False
+344.8072 	EXP 	sam_dom: autoDraw = False
+344.8072 	EXP 	sam_hint: autoDraw = False
+344.8072 	EXP 	pauza_text: autoDraw = False
+344.8072 	EXP 	gate_text: autoDraw = False
+344.8072 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla.png'
+344.8072 	EXP 	stim: autoDraw = True
+348.8082 	EXP 	stim: autoDraw = False
+348.8082 	EXP 	stim: autoDraw = False
+348.8082 	EXP 	blank: autoDraw = True
+349.8034 	INFO 	Keyboard events cleared
+349.8320 	EXP 	blank: autoDraw = False
+349.8320 	EXP 	sam_val: markerPos = None
+349.8320 	EXP 	sam_val: markerPos = None
+349.8320 	EXP 	sam_aro: markerPos = None
+349.8320 	EXP 	sam_aro: markerPos = None
+349.8320 	EXP 	sam_dom: markerPos = None
+349.8320 	EXP 	sam_dom: markerPos = None
+349.8320 	EXP 	sam_val_q: autoDraw = True
+349.8320 	EXP 	sam_val: autoDraw = True
+349.8320 	EXP 	sam_aro_q: autoDraw = True
+349.8320 	EXP 	sam_aro: autoDraw = True
+349.8320 	EXP 	sam_dom_q: autoDraw = True
+349.8320 	EXP 	sam_dom: autoDraw = True
+349.8320 	EXP 	sam_hint: autoDraw = True
+365.1875 	DATA 	Mouse: Left button down, pos=(880,739)
+365.1973 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2118 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2231 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2341 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2463 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2581 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2697 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2813 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.2949 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.3065 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.3181 	EXP 	sam_val: markerPos = np.float64(6.011157601115761)
+365.3212 	DATA 	Mouse:  Left button up, pos=(880,739)
+365.3453 	EXP 	sam_val: markerPos = 6.0
+368.1367 	DATA 	Mouse: Left button down, pos=(328,490)
+368.1618 	EXP 	sam_aro: markerPos = np.float64(2.161785216178522)
+368.1744 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.1866 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.1980 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.2114 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.2233 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.2350 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.2473 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.2617 	EXP 	sam_aro: markerPos = np.float64(2.1548117154811717)
+368.2653 	DATA 	Mouse:  Left button up, pos=(327,490)
+368.2740 	EXP 	sam_aro: markerPos = 2.0
+369.8486 	DATA 	Mouse: Left button down, pos=(1026,233)
+369.8579 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.8701 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.8812 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.8948 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9070 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9187 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9314 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9445 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9562 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9680 	EXP 	sam_dom: markerPos = np.float64(7.02928870292887)
+369.9711 	DATA 	Mouse:  Left button up, pos=(1026,233)
+369.9952 	EXP 	sam_dom: markerPos = 7.0
+370.9217 	EXP 	Device response: <KeyPress from None: t=370.9141014999998, value=space, duration=None>
+370.9237 	DATA 	Keypress: space
+371.0343 	EXP 	Device response: <KeyPress from None: t=370.9141014999998, value=space, duration=0.10823462500002279>
+371.0359 	EXP 	New trial (rep=0, index=17): <Trial 17 (17 in rep 0) data={'proba': np.int64(18), 'stim_id': 'B', 'wariant': 'barwny', 'image': 'stimuli/P3_B_pejzaz_zimna.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(5), 'pauza_po': np.int64(0), 'thisN': 17, 'thisTrialN': 17, 'thisRepN': 0}>
+371.0369 	INFO 	Keyboard events cleared
+371.1093 	EXP 	sam_val_q: autoDraw = False
+371.1093 	EXP 	sam_val: autoDraw = False
+371.1093 	EXP 	sam_aro_q: autoDraw = False
+371.1093 	EXP 	sam_aro: autoDraw = False
+371.1093 	EXP 	sam_dom_q: autoDraw = False
+371.1093 	EXP 	sam_dom: autoDraw = False
+371.1093 	EXP 	sam_hint: autoDraw = False
+371.1093 	EXP 	pauza_text: autoDraw = False
+371.1093 	EXP 	gate_text: autoDraw = False
+371.1093 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna.png'
+371.1093 	EXP 	stim: autoDraw = True
+375.1103 	EXP 	stim: autoDraw = False
+375.1103 	EXP 	stim: autoDraw = False
+375.1103 	EXP 	blank: autoDraw = True
+376.1020 	INFO 	Keyboard events cleared
+376.1268 	EXP 	blank: autoDraw = False
+376.1268 	EXP 	blank: autoDraw = False
+376.1268 	EXP 	sam_val: markerPos = None
+376.1268 	EXP 	sam_val: markerPos = None
+376.1268 	EXP 	sam_aro: markerPos = None
+376.1268 	EXP 	sam_aro: markerPos = None
+376.1268 	EXP 	sam_dom: markerPos = None
+376.1268 	EXP 	sam_dom: markerPos = None
+376.1268 	EXP 	sam_val_q: autoDraw = True
+376.1268 	EXP 	sam_val: autoDraw = True
+376.1268 	EXP 	sam_aro_q: autoDraw = True
+376.1268 	EXP 	sam_aro: autoDraw = True
+376.1268 	EXP 	sam_dom_q: autoDraw = True
+376.1268 	EXP 	sam_dom: autoDraw = True
+376.1268 	EXP 	sam_hint: autoDraw = True
+390.2532 	DATA 	Mouse: Left button down, pos=(615,729)
+390.2626 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.2748 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.2866 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.2979 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3114 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3229 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3345 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3618 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3740 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3820 	DATA 	Mouse:  Left button up, pos=(615,729)
+390.3864 	EXP 	sam_val: markerPos = np.float64(4.163179916317992)
+390.3977 	EXP 	sam_val: markerPos = 4.0
+393.7202 	DATA 	Mouse: Left button down, pos=(852,506)
+393.7451 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.7573 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.7693 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.7812 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.7950 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8075 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8192 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8314 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8447 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8567 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8687 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8805 	EXP 	sam_aro: markerPos = np.float64(5.815899581589958)
+393.8830 	DATA 	Mouse:  Left button up, pos=(852,506)
+393.8952 	EXP 	sam_aro: markerPos = 6.0
+397.8323 	DATA 	Mouse: Left button down, pos=(580,238)
+397.8403 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.8525 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.8646 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.8779 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.8899 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.9020 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.9145 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.9281 	EXP 	sam_dom: markerPos = np.float64(3.9191073919107393)
+397.9318 	DATA 	Mouse:  Left button up, pos=(580,237)
+397.9403 	EXP 	sam_dom: markerPos = 4.0
+398.5094 	EXP 	Device response: <KeyPress from None: t=398.5047023750001, value=space, duration=None>
+398.5117 	DATA 	Keypress: space
+398.6038 	EXP 	Device response: <KeyPress from None: t=398.5047023750001, value=space, duration=0.09679591599979176>
+398.6054 	EXP 	New trial (rep=0, index=18): <Trial 18 (18 in rep 0) data={'proba': np.int64(19), 'stim_id': 'C', 'wariant': 'barwny', 'image': 'stimuli/P3_C_twarz_ciepla.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(5), 'pauza_po': np.int64(0), 'thisN': 18, 'thisTrialN': 18, 'thisRepN': 0}>
+398.6064 	INFO 	Keyboard events cleared
+398.6667 	EXP 	sam_val_q: autoDraw = False
+398.6667 	EXP 	sam_val: autoDraw = False
+398.6667 	EXP 	sam_aro_q: autoDraw = False
+398.6667 	EXP 	sam_aro: autoDraw = False
+398.6667 	EXP 	sam_dom_q: autoDraw = False
+398.6667 	EXP 	sam_dom: autoDraw = False
+398.6667 	EXP 	sam_hint: autoDraw = False
+398.6667 	EXP 	pauza_text: autoDraw = False
+398.6667 	EXP 	gate_text: autoDraw = False
+398.6667 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla.png'
+398.6667 	EXP 	stim: autoDraw = True
+402.6791 	EXP 	stim: autoDraw = False
+402.6791 	EXP 	blank: autoDraw = True
+403.6665 	INFO 	Keyboard events cleared
+403.6920 	EXP 	blank: autoDraw = False
+403.6920 	EXP 	sam_val: markerPos = None
+403.6920 	EXP 	sam_val: markerPos = None
+403.6920 	EXP 	sam_aro: markerPos = None
+403.6920 	EXP 	sam_aro: markerPos = None
+403.6920 	EXP 	sam_dom: markerPos = None
+403.6920 	EXP 	sam_dom: markerPos = None
+403.6920 	EXP 	sam_val_q: autoDraw = True
+403.6920 	EXP 	sam_val: autoDraw = True
+403.6920 	EXP 	sam_aro_q: autoDraw = True
+403.6920 	EXP 	sam_aro: autoDraw = True
+403.6920 	EXP 	sam_dom_q: autoDraw = True
+403.6920 	EXP 	sam_dom: autoDraw = True
+403.6920 	EXP 	sam_hint: autoDraw = True
+411.1196 	DATA 	Mouse: Left button down, pos=(876,752)
+411.1293 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.1408 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.1521 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.1646 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.1780 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.1894 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.2009 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.2130 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.2248 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.2364 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.2477 	EXP 	sam_val: markerPos = np.float64(5.98326359832636)
+411.2511 	DATA 	Mouse:  Left button up, pos=(876,752)
+411.2617 	EXP 	sam_val: markerPos = 6.0
+413.3658 	DATA 	Mouse: Left button down, pos=(1030,747)
+413.3751 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.3872 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.3990 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.4113 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.4232 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.4344 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.4619 	EXP 	sam_val: markerPos = np.float64(7.0571827057182706)
+413.4657 	DATA 	Mouse:  Left button up, pos=(1030,747)
+413.4748 	EXP 	sam_val: markerPos = 7.0
+414.9200 	DATA 	Mouse: Left button down, pos=(323,479)
+414.9296 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+414.9416 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+414.9531 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+414.9645 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+414.9783 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+414.9901 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+415.0021 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+415.0142 	EXP 	sam_aro: markerPos = np.float64(2.1269177126917715)
+415.0175 	DATA 	Mouse:  Left button up, pos=(323,479)
+415.0284 	EXP 	sam_aro: markerPos = 2.0
+418.1814 	DATA 	Mouse: Left button down, pos=(1008,256)
+418.1906 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2023 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2145 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2281 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2400 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2517 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2644 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2779 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.2899 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.3009 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.3285 	EXP 	sam_dom: markerPos = np.float64(6.903765690376569)
+418.3318 	DATA 	Mouse:  Left button up, pos=(1008,256)
+418.3406 	EXP 	sam_dom: markerPos = 7.0
+418.5422 	EXP 	Device response: <KeyPress from None: t=418.5390947909998, value=space, duration=None>
+418.5446 	DATA 	Keypress: space
+418.6037 	EXP 	Device response: <KeyPress from None: t=418.5390947909998, value=space, duration=0.060476542000287736>
+418.6053 	EXP 	New trial (rep=0, index=19): <Trial 19 (19 in rep 0) data={'proba': np.int64(20), 'stim_id': 'D', 'wariant': 'barwny', 'image': 'stimuli/P3_D_twarz_zimna.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(5), 'pauza_po': np.int64(0), 'thisN': 19, 'thisTrialN': 19, 'thisRepN': 0}>
+418.6062 	INFO 	Keyboard events cleared
+418.6678 	EXP 	sam_val_q: autoDraw = False
+418.6678 	EXP 	sam_val: autoDraw = False
+418.6678 	EXP 	sam_aro_q: autoDraw = False
+418.6678 	EXP 	sam_aro: autoDraw = False
+418.6678 	EXP 	sam_dom_q: autoDraw = False
+418.6678 	EXP 	sam_dom: autoDraw = False
+418.6678 	EXP 	sam_hint: autoDraw = False
+418.6678 	EXP 	pauza_text: autoDraw = False
+418.6678 	EXP 	gate_text: autoDraw = False
+418.6678 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna.png'
+418.6678 	EXP 	stim: autoDraw = True
+422.6698 	EXP 	stim: autoDraw = False
+422.6698 	EXP 	stim: autoDraw = False
+422.6698 	EXP 	blank: autoDraw = True
+423.6648 	INFO 	Keyboard events cleared
+423.6928 	EXP 	blank: autoDraw = False
+423.6928 	EXP 	sam_val: markerPos = None
+423.6928 	EXP 	sam_val: markerPos = None
+423.6928 	EXP 	sam_aro: markerPos = None
+423.6928 	EXP 	sam_aro: markerPos = None
+423.6928 	EXP 	sam_dom: markerPos = None
+423.6928 	EXP 	sam_dom: markerPos = None
+423.6928 	EXP 	sam_val_q: autoDraw = True
+423.6928 	EXP 	sam_val: autoDraw = True
+423.6928 	EXP 	sam_aro_q: autoDraw = True
+423.6928 	EXP 	sam_aro: autoDraw = True
+423.6928 	EXP 	sam_dom_q: autoDraw = True
+423.6928 	EXP 	sam_dom: autoDraw = True
+423.6928 	EXP 	sam_hint: autoDraw = True
+428.1318 	DATA 	Mouse: Left button down, pos=(860,753)
+428.1413 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.1525 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.1644 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.1781 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.1897 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.2010 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.2130 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.2246 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.2363 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.2477 	EXP 	sam_val: markerPos = np.float64(5.871687587168759)
+428.2511 	DATA 	Mouse:  Left button up, pos=(860,753)
+428.2613 	EXP 	sam_val: markerPos = 6.0
+429.3350 	DATA 	Mouse: Left button down, pos=(602,500)
+429.3446 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.3570 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.3690 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.3811 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.3948 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4065 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4182 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4304 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4452 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4570 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4648 	DATA 	Mouse:  Left button up, pos=(602,499)
+429.4695 	EXP 	sam_aro: markerPos = np.float64(4.072524407252441)
+429.4811 	EXP 	sam_aro: markerPos = 4.0
+431.4657 	DATA 	Mouse: Left button down, pos=(853,246)
+431.4753 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.4871 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.4989 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5110 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5232 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5352 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5477 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5611 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5734 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5854 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.5976 	EXP 	sam_dom: markerPos = np.float64(5.822873082287308)
+431.6009 	DATA 	Mouse:  Left button up, pos=(853,246)
+431.6114 	EXP 	sam_dom: markerPos = 6.0
+431.8151 	DATA 	Keypress: space
+431.8237 	EXP 	Device response: <KeyPress from None: t=431.81114345799983, value=space, duration=None>
+431.8710 	EXP 	Device response: <KeyPress from None: t=431.81114345799983, value=space, duration=0.055697042000247166>
+431.8725 	EXP 	New trial (rep=0, index=20): <Trial 20 (20 in rep 0) data={'proba': np.int64(21), 'stim_id': 'B_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_B_pejzaz_zimna_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(6), 'pauza_po': np.int64(0), 'thisN': 20, 'thisTrialN': 20, 'thisRepN': 0}>
+431.8733 	INFO 	Keyboard events cleared
+431.9289 	EXP 	sam_val_q: autoDraw = False
+431.9289 	EXP 	sam_val: autoDraw = False
+431.9289 	EXP 	sam_aro_q: autoDraw = False
+431.9289 	EXP 	sam_aro: autoDraw = False
+431.9289 	EXP 	sam_dom_q: autoDraw = False
+431.9289 	EXP 	sam_dom: autoDraw = False
+431.9289 	EXP 	sam_hint: autoDraw = False
+431.9289 	EXP 	pauza_text: autoDraw = False
+431.9289 	EXP 	gate_text: autoDraw = False
+431.9289 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna_achro.png'
+431.9289 	EXP 	stim: autoDraw = True
+435.9287 	EXP 	stim: autoDraw = False
+435.9287 	EXP 	stim: autoDraw = False
+435.9287 	EXP 	blank: autoDraw = True
+436.9177 	INFO 	Keyboard events cleared
+436.9460 	EXP 	blank: autoDraw = False
+436.9460 	EXP 	blank: autoDraw = False
+436.9460 	EXP 	sam_val: markerPos = None
+436.9460 	EXP 	sam_val: markerPos = None
+436.9460 	EXP 	sam_aro: markerPos = None
+436.9460 	EXP 	sam_aro: markerPos = None
+436.9460 	EXP 	sam_dom: markerPos = None
+436.9460 	EXP 	sam_dom: markerPos = None
+436.9460 	EXP 	sam_val_q: autoDraw = True
+436.9460 	EXP 	sam_val: autoDraw = True
+436.9460 	EXP 	sam_aro_q: autoDraw = True
+436.9460 	EXP 	sam_aro: autoDraw = True
+436.9460 	EXP 	sam_dom_q: autoDraw = True
+436.9460 	EXP 	sam_dom: autoDraw = True
+436.9460 	EXP 	sam_hint: autoDraw = True
+437.5331 	DATA 	Mouse: Left button down, pos=(442,744)
+437.5421 	EXP 	sam_val: markerPos = np.float64(2.9567642956764297)
+437.5538 	EXP 	sam_val: markerPos = np.float64(2.9567642956764297)
+437.5648 	EXP 	sam_val: markerPos = np.float64(2.9567642956764297)
+437.5780 	EXP 	sam_val: markerPos = np.float64(2.9567642956764297)
+437.5895 	EXP 	sam_val: markerPos = np.float64(2.9567642956764297)
+437.6005 	EXP 	sam_val: markerPos = np.float64(2.9567642956764297)
+437.6034 	DATA 	Mouse:  Left button up, pos=(442,744)
+437.6125 	EXP 	sam_val: markerPos = 3.0
+439.5004 	DATA 	Mouse: Left button down, pos=(922,470)
+439.6709 	DATA 	Mouse:  Left button up, pos=(922,470)
+439.9984 	DATA 	Mouse: Left button down, pos=(897,483)
+440.0079 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0197 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0310 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0445 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0569 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0686 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0809 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.0950 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.1067 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.1182 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.1306 	EXP 	sam_aro: markerPos = np.float64(6.129707112970712)
+440.1333 	DATA 	Mouse:  Left button up, pos=(897,483)
+440.1451 	EXP 	sam_aro: markerPos = 6.0
+441.3810 	DATA 	Mouse: Left button down, pos=(293,236)
+441.3978 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4112 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4228 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4348 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4473 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4615 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4730 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.4843 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.5117 	EXP 	sam_dom: markerPos = np.float64(1.9177126917712695)
+441.5153 	DATA 	Mouse:  Left button up, pos=(293,236)
+441.5243 	EXP 	sam_dom: markerPos = 2.0
+441.9885 	EXP 	Device response: <KeyPress from None: t=441.9862757909998, value=space, duration=None>
+441.9906 	DATA 	Keypress: space
+442.0645 	EXP 	Device response: <KeyPress from None: t=441.9862757909998, value=space, duration=0.07322324999995544>
+442.0661 	EXP 	New trial (rep=0, index=21): <Trial 21 (21 in rep 0) data={'proba': np.int64(22), 'stim_id': 'C_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_C_twarz_ciepla_achro.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(6), 'pauza_po': np.int64(0), 'thisN': 21, 'thisTrialN': 21, 'thisRepN': 0}>
+442.0671 	INFO 	Keyboard events cleared
+442.1188 	EXP 	sam_val_q: autoDraw = False
+442.1188 	EXP 	sam_val: autoDraw = False
+442.1188 	EXP 	sam_aro_q: autoDraw = False
+442.1188 	EXP 	sam_aro: autoDraw = False
+442.1188 	EXP 	sam_dom_q: autoDraw = False
+442.1188 	EXP 	sam_dom: autoDraw = False
+442.1188 	EXP 	sam_hint: autoDraw = False
+442.1188 	EXP 	pauza_text: autoDraw = False
+442.1188 	EXP 	gate_text: autoDraw = False
+442.1188 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla_achro.png'
+442.1188 	EXP 	stim: autoDraw = True
+446.1151 	EXP 	stim: autoDraw = False
+446.1151 	EXP 	stim: autoDraw = False
+446.1151 	EXP 	blank: autoDraw = True
+447.1119 	INFO 	Keyboard events cleared
+447.1382 	EXP 	blank: autoDraw = False
+447.1382 	EXP 	blank: autoDraw = False
+447.1382 	EXP 	sam_val: markerPos = None
+447.1382 	EXP 	sam_val: markerPos = None
+447.1382 	EXP 	sam_aro: markerPos = None
+447.1382 	EXP 	sam_aro: markerPos = None
+447.1382 	EXP 	sam_dom: markerPos = None
+447.1382 	EXP 	sam_dom: markerPos = None
+447.1382 	EXP 	sam_val_q: autoDraw = True
+447.1382 	EXP 	sam_val: autoDraw = True
+447.1382 	EXP 	sam_aro_q: autoDraw = True
+447.1382 	EXP 	sam_aro: autoDraw = True
+447.1382 	EXP 	sam_dom_q: autoDraw = True
+447.1382 	EXP 	sam_dom: autoDraw = True
+447.1382 	EXP 	sam_hint: autoDraw = True
+453.7643 	DATA 	Mouse: Left button down, pos=(294,708)
+453.8863 	DATA 	Mouse:  Left button up, pos=(294,708)
+454.7351 	DATA 	Mouse: Left button down, pos=(308,737)
+454.7449 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.7564 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.7678 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.7950 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.8073 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.8195 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.8313 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.8445 	EXP 	sam_val: markerPos = np.float64(2.0223152022315203)
+454.8480 	DATA 	Mouse:  Left button up, pos=(308,737)
+454.8570 	EXP 	sam_val: markerPos = 2.0
+457.3151 	DATA 	Mouse: Left button down, pos=(725,500)
+457.3249 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.3370 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.3492 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.3617 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.3737 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.3856 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.3976 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.4113 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.4235 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.4353 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.4472 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.4617 	EXP 	sam_aro: markerPos = np.float64(4.937238493723849)
+457.4648 	DATA 	Mouse:  Left button up, pos=(726,500)
+457.4735 	EXP 	sam_aro: markerPos = 5.0
+458.1830 	DATA 	Mouse: Left button down, pos=(321,243)
+458.1923 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2049 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2170 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2295 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2425 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2545 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2665 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2789 	EXP 	sam_dom: markerPos = np.float64(2.1129707112970713)
+458.2825 	DATA 	Mouse:  Left button up, pos=(321,243)
+458.2910 	EXP 	sam_dom: markerPos = 2.0
+458.5267 	EXP 	Device response: <KeyPress from None: t=458.5239825410001, value=space, duration=None>
+458.5303 	DATA 	Keypress: space
+458.6201 	EXP 	Device response: <KeyPress from None: t=458.5239825410001, value=space, duration=0.08759899999995469>
+458.6217 	EXP 	New trial (rep=0, index=22): <Trial 22 (22 in rep 0) data={'proba': np.int64(23), 'stim_id': 'D_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_D_twarz_zimna_achro.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(6), 'pauza_po': np.int64(0), 'thisN': 22, 'thisTrialN': 22, 'thisRepN': 0}>
+458.6225 	INFO 	Keyboard events cleared
+458.6729 	EXP 	sam_val_q: autoDraw = False
+458.6729 	EXP 	sam_val: autoDraw = False
+458.6729 	EXP 	sam_aro_q: autoDraw = False
+458.6729 	EXP 	sam_aro: autoDraw = False
+458.6729 	EXP 	sam_dom_q: autoDraw = False
+458.6729 	EXP 	sam_dom: autoDraw = False
+458.6729 	EXP 	sam_hint: autoDraw = False
+458.6729 	EXP 	pauza_text: autoDraw = False
+458.6729 	EXP 	gate_text: autoDraw = False
+458.6729 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna_achro.png'
+458.6729 	EXP 	stim: autoDraw = True
+462.6725 	EXP 	stim: autoDraw = False
+462.6725 	EXP 	stim: autoDraw = False
+462.6725 	EXP 	blank: autoDraw = True
+463.6607 	INFO 	Keyboard events cleared
+463.6864 	EXP 	blank: autoDraw = False
+463.6864 	EXP 	blank: autoDraw = False
+463.6864 	EXP 	sam_val: markerPos = None
+463.6864 	EXP 	sam_val: markerPos = None
+463.6864 	EXP 	sam_aro: markerPos = None
+463.6864 	EXP 	sam_aro: markerPos = None
+463.6864 	EXP 	sam_dom: markerPos = None
+463.6864 	EXP 	sam_dom: markerPos = None
+463.6864 	EXP 	sam_val_q: autoDraw = True
+463.6864 	EXP 	sam_val: autoDraw = True
+463.6864 	EXP 	sam_aro_q: autoDraw = True
+463.6864 	EXP 	sam_aro: autoDraw = True
+463.6864 	EXP 	sam_dom_q: autoDraw = True
+463.6864 	EXP 	sam_dom: autoDraw = True
+463.6864 	EXP 	sam_hint: autoDraw = True
+465.8149 	DATA 	Mouse: Left button down, pos=(290,734)
+465.8239 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.8356 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.8477 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.8616 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.8728 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.8839 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.8952 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.9064 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.9175 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.9293 	EXP 	sam_val: markerPos = np.float64(1.896792189679219)
+465.9328 	DATA 	Mouse:  Left button up, pos=(290,734)
+465.9413 	EXP 	sam_val: markerPos = 2.0
+466.9540 	DATA 	Mouse: Left button down, pos=(720,517)
+466.9638 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+466.9784 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+466.9898 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0012 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0129 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0247 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0366 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0478 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0613 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0735 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0852 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.0973 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.1118 	EXP 	sam_aro: markerPos = np.float64(4.895397489539749)
+467.1151 	DATA 	Mouse:  Left button up, pos=(720,517)
+467.1238 	EXP 	sam_aro: markerPos = 5.0
+467.9708 	DATA 	Mouse: Left button down, pos=(298,252)
+467.9807 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+467.9949 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0067 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0185 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0309 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0447 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0568 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0648 	DATA 	Mouse:  Left button up, pos=(298,252)
+468.0691 	EXP 	sam_dom: markerPos = np.float64(1.9525801952580197)
+468.0809 	EXP 	sam_dom: markerPos = 2.0
+468.4777 	EXP 	Device response: <KeyPress from None: t=468.4761618750001, value=space, duration=None>
+468.4818 	DATA 	Keypress: space
+468.5986 	EXP 	Device response: <KeyPress from None: t=468.4761618750001, value=space, duration=0.12022475000003396>
+468.6003 	EXP 	New trial (rep=0, index=23): <Trial 23 (23 in rep 0) data={'proba': np.int64(24), 'stim_id': 'A_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_A_pejzaz_ciepla_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(6), 'pauza_po': np.int64(0), 'thisN': 23, 'thisTrialN': 23, 'thisRepN': 0}>
+468.6012 	INFO 	Keyboard events cleared
+468.6606 	EXP 	sam_val_q: autoDraw = False
+468.6606 	EXP 	sam_val: autoDraw = False
+468.6606 	EXP 	sam_aro_q: autoDraw = False
+468.6606 	EXP 	sam_aro: autoDraw = False
+468.6606 	EXP 	sam_dom_q: autoDraw = False
+468.6606 	EXP 	sam_dom: autoDraw = False
+468.6606 	EXP 	sam_hint: autoDraw = False
+468.6606 	EXP 	pauza_text: autoDraw = False
+468.6606 	EXP 	gate_text: autoDraw = False
+468.6606 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla_achro.png'
+468.6606 	EXP 	stim: autoDraw = True
+472.6649 	EXP 	stim: autoDraw = False
+472.6649 	EXP 	blank: autoDraw = True
+473.6563 	INFO 	Keyboard events cleared
+473.6784 	EXP 	blank: autoDraw = False
+473.6784 	EXP 	sam_val: markerPos = None
+473.6784 	EXP 	sam_val: markerPos = None
+473.6784 	EXP 	sam_aro: markerPos = None
+473.6784 	EXP 	sam_aro: markerPos = None
+473.6784 	EXP 	sam_dom: markerPos = None
+473.6784 	EXP 	sam_dom: markerPos = None
+473.6784 	EXP 	sam_val_q: autoDraw = True
+473.6784 	EXP 	sam_val: autoDraw = True
+473.6784 	EXP 	sam_aro_q: autoDraw = True
+473.6784 	EXP 	sam_aro: autoDraw = True
+473.6784 	EXP 	sam_dom_q: autoDraw = True
+473.6784 	EXP 	sam_dom: autoDraw = True
+473.6784 	EXP 	sam_hint: autoDraw = True
+474.2711 	DATA 	Mouse: Left button down, pos=(307,722)
+474.3875 	DATA 	Mouse:  Left button up, pos=(307,722)
+474.8479 	DATA 	Mouse: Left button down, pos=(307,724)
+474.8654 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.8780 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.8901 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9022 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9144 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9280 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9399 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9517 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9641 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9784 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+474.9894 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+475.0005 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+475.0126 	EXP 	sam_val: markerPos = np.float64(2.01534170153417)
+475.0154 	DATA 	Mouse:  Left button up, pos=(307,725)
+475.0239 	EXP 	sam_val: markerPos = 2.0
+475.7984 	DATA 	Mouse: Left button down, pos=(746,512)
+475.8078 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.8184 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.8452 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.8569 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.8686 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.8811 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.8946 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9064 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9182 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9311 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9447 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9558 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9673 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9794 	EXP 	sam_aro: markerPos = np.float64(5.076708507670851)
+475.9829 	DATA 	Mouse:  Left button up, pos=(746,512)
+475.9918 	EXP 	sam_aro: markerPos = 5.0
+476.6639 	DATA 	Mouse: Left button down, pos=(316,266)
+476.6736 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.6849 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.6974 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7116 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7238 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7357 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7476 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7614 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7734 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7812 	DATA 	Mouse:  Left button up, pos=(316,266)
+476.7856 	EXP 	sam_dom: markerPos = np.float64(2.078103207810321)
+476.7978 	EXP 	sam_dom: markerPos = 2.0
+477.2430 	EXP 	Device response: <KeyPress from None: t=477.2342227500001, value=space, duration=None>
+477.2454 	DATA 	Keypress: space
+477.3811 	EXP 	Device response: <KeyPress from None: t=477.2342227500001, value=space, duration=0.1375465829996756>
+477.3829 	EXP 	New trial (rep=0, index=24): <Trial 24 (24 in rep 0) data={'proba': np.int64(25), 'stim_id': 'C', 'wariant': 'barwny', 'image': 'stimuli/P3_C_twarz_ciepla.png', 'kategoria': 'twarz', 'tonacja': 'ciepla', 'cykl': np.int64(7), 'pauza_po': np.int64(0), 'thisN': 24, 'thisTrialN': 24, 'thisRepN': 0}>
+477.3838 	INFO 	Keyboard events cleared
+477.4485 	EXP 	sam_val_q: autoDraw = False
+477.4485 	EXP 	sam_val: autoDraw = False
+477.4485 	EXP 	sam_aro_q: autoDraw = False
+477.4485 	EXP 	sam_aro: autoDraw = False
+477.4485 	EXP 	sam_dom_q: autoDraw = False
+477.4485 	EXP 	sam_dom: autoDraw = False
+477.4485 	EXP 	sam_hint: autoDraw = False
+477.4485 	EXP 	pauza_text: autoDraw = False
+477.4485 	EXP 	gate_text: autoDraw = False
+477.4485 	EXP 	stim: image = 'stimuli/P3_C_twarz_ciepla.png'
+477.4485 	EXP 	stim: autoDraw = True
+481.4543 	EXP 	stim: autoDraw = False
+481.4543 	EXP 	blank: autoDraw = True
+482.4483 	INFO 	Keyboard events cleared
+482.4735 	EXP 	blank: autoDraw = False
+482.4735 	EXP 	sam_val: markerPos = None
+482.4735 	EXP 	sam_val: markerPos = None
+482.4735 	EXP 	sam_aro: markerPos = None
+482.4735 	EXP 	sam_aro: markerPos = None
+482.4735 	EXP 	sam_dom: markerPos = None
+482.4735 	EXP 	sam_dom: markerPos = None
+482.4735 	EXP 	sam_val_q: autoDraw = True
+482.4735 	EXP 	sam_val: autoDraw = True
+482.4735 	EXP 	sam_aro_q: autoDraw = True
+482.4735 	EXP 	sam_aro: autoDraw = True
+482.4735 	EXP 	sam_dom_q: autoDraw = True
+482.4735 	EXP 	sam_dom: autoDraw = True
+482.4735 	EXP 	sam_hint: autoDraw = True
+483.2830 	DATA 	Mouse: Left button down, pos=(1036,747)
+483.2922 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3045 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3161 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3280 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3395 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3511 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3784 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.3906 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.4028 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.4144 	EXP 	sam_val: markerPos = np.float64(7.0990237099023705)
+483.4178 	DATA 	Mouse:  Left button up, pos=(1036,747)
+483.4278 	EXP 	sam_val: markerPos = 7.0
+484.4986 	DATA 	Mouse: wheel shift=(0,0), pos=(479,490)
+484.5136 	DATA 	Mouse: wheel shift=(0,0), pos=(479,490)
+485.1367 	DATA 	Mouse: Left button down, pos=(314,497)
+485.1615 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.1737 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.1858 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.1979 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.2113 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.2233 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.2313 	DATA 	Mouse:  Left button up, pos=(314,497)
+485.2357 	EXP 	sam_aro: markerPos = np.float64(2.0641562064156207)
+485.2477 	EXP 	sam_aro: markerPos = 2.0
+486.4158 	DATA 	Mouse: Left button down, pos=(1021,264)
+486.4254 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.4383 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.4504 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.4628 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.4750 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.4872 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.4991 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.5117 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.5239 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.5323 	DATA 	Mouse:  Left button up, pos=(1021,264)
+486.5368 	EXP 	sam_dom: markerPos = np.float64(6.99442119944212)
+486.5484 	EXP 	sam_dom: markerPos = 7.0
+486.7770 	EXP 	Device response: <KeyPress from None: t=486.7685481249998, value=space, duration=None>
+486.7793 	DATA 	Keypress: space
+486.8487 	EXP 	Device response: <KeyPress from None: t=486.7685481249998, value=space, duration=0.07682900000008885>
+486.8502 	EXP 	New trial (rep=0, index=25): <Trial 25 (25 in rep 0) data={'proba': np.int64(26), 'stim_id': 'D', 'wariant': 'barwny', 'image': 'stimuli/P3_D_twarz_zimna.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(7), 'pauza_po': np.int64(0), 'thisN': 25, 'thisTrialN': 25, 'thisRepN': 0}>
+486.8512 	INFO 	Keyboard events cleared
+486.9123 	EXP 	sam_val_q: autoDraw = False
+486.9123 	EXP 	sam_val: autoDraw = False
+486.9123 	EXP 	sam_aro_q: autoDraw = False
+486.9123 	EXP 	sam_aro: autoDraw = False
+486.9123 	EXP 	sam_dom_q: autoDraw = False
+486.9123 	EXP 	sam_dom: autoDraw = False
+486.9123 	EXP 	sam_hint: autoDraw = False
+486.9123 	EXP 	pauza_text: autoDraw = False
+486.9123 	EXP 	gate_text: autoDraw = False
+486.9123 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna.png'
+486.9123 	EXP 	stim: autoDraw = True
+490.9113 	EXP 	stim: autoDraw = False
+490.9113 	EXP 	stim: autoDraw = False
+490.9113 	EXP 	blank: autoDraw = True
+491.9011 	INFO 	Keyboard events cleared
+491.9241 	EXP 	blank: autoDraw = False
+491.9241 	EXP 	blank: autoDraw = False
+491.9241 	EXP 	sam_val: markerPos = None
+491.9241 	EXP 	sam_val: markerPos = None
+491.9241 	EXP 	sam_aro: markerPos = None
+491.9241 	EXP 	sam_aro: markerPos = None
+491.9241 	EXP 	sam_dom: markerPos = None
+491.9241 	EXP 	sam_dom: markerPos = None
+491.9241 	EXP 	sam_val_q: autoDraw = True
+491.9241 	EXP 	sam_val: autoDraw = True
+491.9241 	EXP 	sam_aro_q: autoDraw = True
+491.9241 	EXP 	sam_aro: autoDraw = True
+491.9241 	EXP 	sam_dom_q: autoDraw = True
+491.9241 	EXP 	sam_dom: autoDraw = True
+491.9241 	EXP 	sam_hint: autoDraw = True
+492.4660 	DATA 	Mouse: Left button down, pos=(895,733)
+492.4753 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.4874 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.4988 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5108 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5221 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5335 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5454 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5569 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5642 	DATA 	Mouse:  Left button up, pos=(895,733)
+492.5685 	EXP 	sam_val: markerPos = np.float64(6.115760111576011)
+492.5805 	EXP 	sam_val: markerPos = 6.0
+494.6484 	DATA 	Mouse: Left button down, pos=(454,493)
+494.6578 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.6703 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.6824 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.6945 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.7063 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.7178 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.7448 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.7568 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.7643 	DATA 	Mouse:  Left button up, pos=(454,493)
+494.7689 	EXP 	sam_aro: markerPos = np.float64(3.0404463040446306)
+494.7808 	EXP 	sam_aro: markerPos = 3.0
+496.4493 	DATA 	Mouse: Left button down, pos=(738,246)
+496.4590 	EXP 	sam_dom: markerPos = np.float64(5.02092050209205)
+496.4713 	EXP 	sam_dom: markerPos = np.float64(5.02092050209205)
+496.4831 	EXP 	sam_dom: markerPos = np.float64(5.02092050209205)
+496.4955 	EXP 	sam_dom: markerPos = np.float64(5.02092050209205)
+496.5073 	EXP 	sam_dom: markerPos = np.float64(5.02092050209205)
+496.5150 	DATA 	Mouse:  Left button up, pos=(738,246)
+496.5195 	EXP 	sam_dom: markerPos = np.float64(5.02092050209205)
+496.5310 	EXP 	sam_dom: markerPos = 5.0
+496.7870 	EXP 	Device response: <KeyPress from None: t=496.778776375, value=space, duration=None>
+496.7890 	DATA 	Keypress: space
+496.8713 	EXP 	Device response: <KeyPress from None: t=496.778776375, value=space, duration=0.08861716599994907>
+496.8729 	EXP 	New trial (rep=0, index=26): <Trial 26 (26 in rep 0) data={'proba': np.int64(27), 'stim_id': 'A', 'wariant': 'barwny', 'image': 'stimuli/P3_A_pejzaz_ciepla.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(7), 'pauza_po': np.int64(0), 'thisN': 26, 'thisTrialN': 26, 'thisRepN': 0}>
+496.8738 	INFO 	Keyboard events cleared
+496.9474 	EXP 	sam_val_q: autoDraw = False
+496.9474 	EXP 	sam_val: autoDraw = False
+496.9474 	EXP 	sam_aro_q: autoDraw = False
+496.9474 	EXP 	sam_aro: autoDraw = False
+496.9474 	EXP 	sam_dom_q: autoDraw = False
+496.9474 	EXP 	sam_dom: autoDraw = False
+496.9474 	EXP 	sam_hint: autoDraw = False
+496.9474 	EXP 	pauza_text: autoDraw = False
+496.9474 	EXP 	gate_text: autoDraw = False
+496.9474 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla.png'
+496.9474 	EXP 	stim: autoDraw = True
+500.9504 	EXP 	stim: autoDraw = False
+500.9504 	EXP 	blank: autoDraw = True
+501.9417 	INFO 	Keyboard events cleared
+501.9700 	EXP 	blank: autoDraw = False
+501.9700 	EXP 	sam_val: markerPos = None
+501.9700 	EXP 	sam_val: markerPos = None
+501.9700 	EXP 	sam_aro: markerPos = None
+501.9700 	EXP 	sam_aro: markerPos = None
+501.9700 	EXP 	sam_dom: markerPos = None
+501.9700 	EXP 	sam_dom: markerPos = None
+501.9700 	EXP 	sam_val_q: autoDraw = True
+501.9700 	EXP 	sam_val: autoDraw = True
+501.9700 	EXP 	sam_aro_q: autoDraw = True
+501.9700 	EXP 	sam_aro: autoDraw = True
+501.9700 	EXP 	sam_dom_q: autoDraw = True
+501.9700 	EXP 	sam_dom: autoDraw = True
+501.9700 	EXP 	sam_hint: autoDraw = True
+504.3812 	DATA 	Mouse: Left button down, pos=(1018,721)
+504.5053 	DATA 	Mouse:  Left button up, pos=(1018,721)
+505.0311 	DATA 	Mouse: Left button down, pos=(1028,740)
+505.0474 	EXP 	sam_val: markerPos = np.float64(7.04323570432357)
+505.0613 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.0729 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.0841 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.0961 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1078 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1196 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1310 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1443 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1562 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1677 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1949 	EXP 	sam_val: markerPos = np.float64(7.05020920502092)
+505.1986 	DATA 	Mouse:  Left button up, pos=(1029,740)
+505.2077 	EXP 	sam_val: markerPos = 7.0
+517.2148 	DATA 	Mouse: Left button down, pos=(754,508)
+517.2241 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.2354 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.2477 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.2611 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.2730 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.2846 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3117 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3238 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3359 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3477 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3615 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3732 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3810 	DATA 	Mouse:  Left button up, pos=(754,508)
+517.3858 	EXP 	sam_aro: markerPos = np.float64(5.132496513249651)
+517.3976 	EXP 	sam_aro: markerPos = 5.0
+518.7654 	DATA 	Mouse: Left button down, pos=(602,236)
+518.7755 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.7871 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.7988 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.8114 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.8237 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.8357 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.8477 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.8612 	EXP 	sam_dom: markerPos = np.float64(4.072524407252441)
+518.8647 	DATA 	Mouse:  Left button up, pos=(602,236)
+518.8734 	EXP 	sam_dom: markerPos = 4.0
+519.6384 	EXP 	Device response: <KeyPress from None: t=519.6356330410001, value=space, duration=None>
+519.6405 	DATA 	Keypress: space
+519.7322 	EXP 	Device response: <KeyPress from None: t=519.6356330410001, value=space, duration=0.08773970899983397>
+519.7337 	EXP 	New trial (rep=0, index=27): <Trial 27 (27 in rep 0) data={'proba': np.int64(28), 'stim_id': 'D_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_D_twarz_zimna_achro.png', 'kategoria': 'twarz', 'tonacja': 'zimna', 'cykl': np.int64(8), 'pauza_po': np.int64(0), 'thisN': 27, 'thisTrialN': 27, 'thisRepN': 0}>
+519.7344 	INFO 	Keyboard events cleared
+519.7829 	EXP 	sam_val_q: autoDraw = False
+519.7829 	EXP 	sam_val: autoDraw = False
+519.7829 	EXP 	sam_aro_q: autoDraw = False
+519.7829 	EXP 	sam_aro: autoDraw = False
+519.7829 	EXP 	sam_dom_q: autoDraw = False
+519.7829 	EXP 	sam_dom: autoDraw = False
+519.7829 	EXP 	sam_hint: autoDraw = False
+519.7829 	EXP 	pauza_text: autoDraw = False
+519.7829 	EXP 	gate_text: autoDraw = False
+519.7829 	EXP 	stim: image = 'stimuli/P3_D_twarz_zimna_achro.png'
+519.7829 	EXP 	stim: autoDraw = True
+523.7880 	EXP 	stim: autoDraw = False
+523.7880 	EXP 	stim: autoDraw = False
+523.7880 	EXP 	blank: autoDraw = True
+524.7823 	INFO 	Keyboard events cleared
+524.8111 	EXP 	blank: autoDraw = False
+524.8111 	EXP 	sam_val: markerPos = None
+524.8111 	EXP 	sam_val: markerPos = None
+524.8111 	EXP 	sam_aro: markerPos = None
+524.8111 	EXP 	sam_aro: markerPos = None
+524.8111 	EXP 	sam_dom: markerPos = None
+524.8111 	EXP 	sam_dom: markerPos = None
+524.8111 	EXP 	sam_val_q: autoDraw = True
+524.8111 	EXP 	sam_val: autoDraw = True
+524.8111 	EXP 	sam_aro_q: autoDraw = True
+524.8111 	EXP 	sam_aro: autoDraw = True
+524.8111 	EXP 	sam_dom_q: autoDraw = True
+524.8111 	EXP 	sam_dom: autoDraw = True
+524.8111 	EXP 	sam_hint: autoDraw = True
+526.9650 	DATA 	Mouse: Left button down, pos=(316,758)
+526.9739 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+526.9860 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+526.9975 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0115 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0234 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0352 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0472 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0612 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0727 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.0843 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.1116 	EXP 	sam_val: markerPos = np.float64(2.078103207810321)
+527.1150 	DATA 	Mouse:  Left button up, pos=(316,758)
+527.1239 	EXP 	sam_val: markerPos = 2.0
+529.4141 	DATA 	Mouse: Left button down, pos=(714,487)
+529.4311 	EXP 	sam_aro: markerPos = np.float64(4.853556485355648)
+529.4446 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.4562 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.4676 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.4950 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5066 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5183 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5309 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5445 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5559 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5676 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5794 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+529.5830 	DATA 	Mouse:  Left button up, pos=(715,487)
+529.5917 	EXP 	sam_aro: markerPos = 5.0
+530.2470 	DATA 	Mouse: Left button down, pos=(326,237)
+530.2563 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.2680 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.2949 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3072 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3192 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3310 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3445 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3566 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3680 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3803 	EXP 	sam_dom: markerPos = np.float64(2.1478382147838215)
+530.3827 	DATA 	Mouse:  Left button up, pos=(326,237)
+530.3951 	EXP 	sam_dom: markerPos = 2.0
+530.6144 	EXP 	Device response: <KeyPress from None: t=530.6129236660001, value=space, duration=None>
+530.6164 	DATA 	Keypress: space
+530.7086 	EXP 	Device response: <KeyPress from None: t=530.6129236660001, value=space, duration=0.08734891699987202>
+530.7099 	EXP 	New trial (rep=0, index=28): <Trial 28 (28 in rep 0) data={'proba': np.int64(29), 'stim_id': 'A_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_A_pejzaz_ciepla_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'ciepla', 'cykl': np.int64(8), 'pauza_po': np.int64(0), 'thisN': 28, 'thisTrialN': 28, 'thisRepN': 0}>
+530.7109 	INFO 	Keyboard events cleared
+530.7685 	EXP 	sam_val_q: autoDraw = False
+530.7685 	EXP 	sam_val: autoDraw = False
+530.7685 	EXP 	sam_aro_q: autoDraw = False
+530.7685 	EXP 	sam_aro: autoDraw = False
+530.7685 	EXP 	sam_dom_q: autoDraw = False
+530.7685 	EXP 	sam_dom: autoDraw = False
+530.7685 	EXP 	sam_hint: autoDraw = False
+530.7685 	EXP 	pauza_text: autoDraw = False
+530.7685 	EXP 	gate_text: autoDraw = False
+530.7685 	EXP 	stim: image = 'stimuli/P3_A_pejzaz_ciepla_achro.png'
+530.7685 	EXP 	stim: autoDraw = True
+534.7671 	EXP 	stim: autoDraw = False
+534.7671 	EXP 	stim: autoDraw = False
+534.7671 	EXP 	blank: autoDraw = True
+535.7640 	INFO 	Keyboard events cleared
+535.7894 	EXP 	blank: autoDraw = False
+535.7894 	EXP 	sam_val: markerPos = None
+535.7894 	EXP 	sam_val: markerPos = None
+535.7894 	EXP 	sam_aro: markerPos = None
+535.7894 	EXP 	sam_aro: markerPos = None
+535.7894 	EXP 	sam_dom: markerPos = None
+535.7894 	EXP 	sam_dom: markerPos = None
+535.7894 	EXP 	sam_val_q: autoDraw = True
+535.7894 	EXP 	sam_val: autoDraw = True
+535.7894 	EXP 	sam_aro_q: autoDraw = True
+535.7894 	EXP 	sam_aro: autoDraw = True
+535.7894 	EXP 	sam_dom_q: autoDraw = True
+535.7894 	EXP 	sam_dom: autoDraw = True
+535.7894 	EXP 	sam_hint: autoDraw = True
+537.0805 	DATA 	Mouse: Left button down, pos=(336,751)
+537.0975 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1112 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1224 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1339 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1461 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1579 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1700 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1815 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.1938 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.2060 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.2177 	EXP 	sam_val: markerPos = np.float64(2.217573221757322)
+537.2211 	DATA 	Mouse:  Left button up, pos=(336,751)
+537.2303 	EXP 	sam_val: markerPos = 2.0
+539.0504 	DATA 	Mouse: Left button down, pos=(714,495)
+539.0611 	EXP 	sam_aro: markerPos = np.float64(4.853556485355648)
+539.0729 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.0847 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.0971 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1112 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1229 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1344 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1616 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1739 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1860 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.1975 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.2114 	EXP 	sam_aro: markerPos = np.float64(4.860529986052999)
+539.2144 	DATA 	Mouse:  Left button up, pos=(715,495)
+539.2233 	EXP 	sam_aro: markerPos = 5.0
+539.6671 	DATA 	Mouse: Left button down, pos=(315,293)
+539.7646 	DATA 	Mouse:  Left button up, pos=(315,293)
+540.3317 	DATA 	Mouse: Left button down, pos=(319,248)
+540.3418 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.3542 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.3663 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.3789 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.3913 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.4040 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.4161 	EXP 	sam_dom: markerPos = np.float64(2.099023709902371)
+540.4191 	DATA 	Mouse:  Left button up, pos=(319,248)
+540.4286 	EXP 	sam_dom: markerPos = 2.0
+540.6368 	DATA 	Keypress: space
+540.6445 	EXP 	Device response: <KeyPress from None: t=540.6329450410001, value=space, duration=None>
+540.7494 	EXP 	Device response: <KeyPress from None: t=540.6329450410001, value=space, duration=0.10469958399971802>
+540.7508 	EXP 	New trial (rep=0, index=29): <Trial 29 (29 in rep 0) data={'proba': np.int64(30), 'stim_id': 'B_achro', 'wariant': 'achromatyczny', 'image': 'stimuli/P3_B_pejzaz_zimna_achro.png', 'kategoria': 'pejzaz', 'tonacja': 'zimna', 'cykl': np.int64(8), 'pauza_po': np.int64(0), 'thisN': 29, 'thisTrialN': 29, 'thisRepN': 0}>
+540.7518 	INFO 	Keyboard events cleared
+540.8068 	EXP 	sam_val_q: autoDraw = False
+540.8068 	EXP 	sam_val: autoDraw = False
+540.8068 	EXP 	sam_aro_q: autoDraw = False
+540.8068 	EXP 	sam_aro: autoDraw = False
+540.8068 	EXP 	sam_dom_q: autoDraw = False
+540.8068 	EXP 	sam_dom: autoDraw = False
+540.8068 	EXP 	sam_hint: autoDraw = False
+540.8068 	EXP 	pauza_text: autoDraw = False
+540.8068 	EXP 	gate_text: autoDraw = False
+540.8068 	EXP 	stim: image = 'stimuli/P3_B_pejzaz_zimna_achro.png'
+540.8068 	EXP 	stim: autoDraw = True
+544.8058 	EXP 	stim: autoDraw = False
+544.8058 	EXP 	blank: autoDraw = True
+545.8017 	INFO 	Keyboard events cleared
+545.8300 	EXP 	blank: autoDraw = False
+545.8300 	EXP 	blank: autoDraw = False
+545.8300 	EXP 	sam_val: markerPos = None
+545.8300 	EXP 	sam_val: markerPos = None
+545.8300 	EXP 	sam_aro: markerPos = None
+545.8300 	EXP 	sam_aro: markerPos = None
+545.8300 	EXP 	sam_dom: markerPos = None
+545.8300 	EXP 	sam_dom: markerPos = None
+545.8300 	EXP 	sam_val_q: autoDraw = True
+545.8300 	EXP 	sam_val: autoDraw = True
+545.8300 	EXP 	sam_aro_q: autoDraw = True
+545.8300 	EXP 	sam_aro: autoDraw = True
+545.8300 	EXP 	sam_dom_q: autoDraw = True
+545.8300 	EXP 	sam_dom: autoDraw = True
+545.8300 	EXP 	sam_hint: autoDraw = True
+546.6144 	DATA 	Mouse: Left button down, pos=(304,754)
+546.6242 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.6365 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.6490 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.6616 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.6736 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.6855 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.6975 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.7113 	EXP 	sam_val: markerPos = np.float64(1.9944211994421202)
+546.7150 	DATA 	Mouse:  Left button up, pos=(304,754)
+546.7236 	EXP 	sam_val: markerPos = 2.0
+547.6365 	DATA 	Mouse: Left button down, pos=(730,501)
+547.6461 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.6580 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.6698 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.6809 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.6945 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.7070 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.7190 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.7310 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.7446 	EXP 	sam_aro: markerPos = np.float64(4.96513249651325)
+547.7477 	DATA 	Mouse:  Left button up, pos=(730,501)
+547.7563 	EXP 	sam_aro: markerPos = 5.0
+548.2369 	DATA 	Mouse: Left button down, pos=(287,233)
+548.2472 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.2615 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.2735 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.2854 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.2974 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.3113 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.3229 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.3344 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.3616 	EXP 	sam_dom: markerPos = np.float64(1.875871687587169)
+548.3649 	DATA 	Mouse:  Left button up, pos=(287,233)
+548.3741 	EXP 	sam_dom: markerPos = 2.0
+548.6036 	DATA 	Keypress: space
+548.6105 	EXP 	Device response: <KeyPress from None: t=548.6003969159999, value=space, duration=None>
+548.7154 	EXP 	Device response: <KeyPress from None: t=548.6003969159999, value=space, duration=0.10812412499990387>
+548.7229 	EXP 	sam_val_q: autoDraw = False
+548.7229 	EXP 	sam_val: autoDraw = False
+548.7229 	EXP 	sam_aro_q: autoDraw = False
+548.7229 	EXP 	sam_aro: autoDraw = False
+548.7229 	EXP 	sam_dom_q: autoDraw = False
+548.7229 	EXP 	sam_dom: autoDraw = False
+548.7229 	EXP 	sam_hint: autoDraw = False
+548.7229 	EXP 	pauza_text: autoDraw = False
+548.7229 	EXP 	end_text: autoDraw = True
+549.7154 	EXP 	eyetracker.setRecordingState(False)
+551.7228 	EXP 	end_text: autoDraw = False
+551.7228 	EXP 	end_text: autoDraw = False
+551.7230 	EXP 	P3_QBS01: status = STOPPED
+552.2666 	INFO 	saved data to '/Users/dklnn/Downloads/M2_P3_POPRAWIONE_30_PROB/M2_P3/experiment/data/P3_QBS01_TEST-01_001_2026-11-29_2114.csv'
+552.2687 	INFO 	saved data to /Users/dklnn/Downloads/M2_P3_POPRAWIONE_30_PROB/M2_P3/experiment/data/P3_QBS01_TEST-01_001_2026-11-29_2114.psydat
